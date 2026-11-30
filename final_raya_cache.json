@@ -1,0 +1,1714 @@
+{
+  "who was vivekananda": {
+    "source": "Wikipedia",
+    "text": "Swami Vivekananda () (12 January 1863 – 4 July 1902), born Narendranath Datta, was an Indian Hindu monk, philosopher, author, religious teacher, and the chief disciple of the Indian mystic Ramakrishna. Vivekananda was a major figure in the introduction of Vedanta and Yoga to the Western world, and is credited with raising interfaith awareness and elevating Hinduism to the status of a major world religion.\nVivekananda showed an early inclination towards religion and spirituality.",
+    "confidence": 0.9,
+    "meta": {},
+    "sources": {
+      "Wikipedia": true
+    }
+  },
+  "why is dna so important": {
+    "source": "Wikipedia",
+    "text": "Junk DNA (non-functional DNA) is a DNA sequence that has no known biological function. Most organisms have some junk DNA in their genomes—mostly pseudogenes and fragments of transposons and viruses—but it is possible that some organisms have substantial amounts of junk DNA.\nAll protein-coding regions are generally considered to be functional elements in genomes. Additionally, non-protein coding regions such as genes for ribosomal RNA and transfer RNA, regulatory sequences, origins of replication, centromeres, telomeres, and scaffold attachment regions are considered as functional elements.",
+    "confidence": 0.9,
+    "meta": {},
+    "sources": {
+      "Wikipedia": true
+    }
+  },
+  "latest research on space": {
+    "source": "Safe Fallback",
+    "text": "This topic is evolving and requires up-to-date sources. Here is a reliable overview based on established knowledge.",
+    "meta": {}
+  },
+  "explain gravity in 3 lines": {
+    "source": "Cloud LLM",
+    "text": "[cloud disabled] OPENAI_API_KEY not set",
+    "confidence": 0.9,
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    },
+    "sources": {
+      "Cloud LLM": true
+    }
+  },
+  "what is a black hole": {
+    "source": "Cloud LLM",
+    "text": "[cloud disabled] OPENAI_API_KEY not set",
+    "confidence": 0.9,
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    },
+    "sources": {
+      "Cloud LLM": true
+    }
+  },
+  "define democracy": {
+    "source": "Local LLM",
+    "text": "Democracy is a form of government in which power is held by the people, either directly or through elected representatives. In a democratic system, citizens have the right to participate in the decision-making process, express their opinions, and vote for leaders who will represent them.\n\nThe key characteristics of democracy include:\n\n1. Free and fair elections: Citizens have the right to vote for their preferred candidates and leaders.\n2. Protection of individual rights and freedoms: Democracy is built on the principles of equality, justice, and human dignity.\n3. Rule of law: Laws are made and enforced by elected officials, rather than by a monarch or dictator.\n4. Accountability: Elected officials are accountable to the people they represent, and can be removed from office through peaceful means such as elections or impeachment.\n5. Transparency: Government decision-making processes are transparent, and citizens have access to information about their government's actions.\n\nThere are different types of democracies, including:\n\n1. Direct democracy: In this system, citizens participate directly in decision-making by voting on laws and policies.\n2. Representative democracy: Citizens elect representatives to make decisions on their behalf.\n3. Constitutional democracy: A form of representative democracy that is guided by a constitution or set of rules that limit the power of government.\n\nThe benefits of democracy include:\n\n1. Protection of individual rights and freedoms\n2. Promotion of social justice and equality\n3. Encouragement of participation and engagement in civic life\n4. Accountability and transparency in government decision-making\n5. Peaceful transfer of power\n\nHowever, democracies can also face challenges such as:\n\n1. Corruption and abuse of power\n2. Polarization and division among citizens\n3. Inequality and social unrest\n4. External threats to democratic institutions",
+    "confidence": 0.9,
+    "meta": {}
+  },
+  "who was job charnok": {
+    "source": "Cloud LLM",
+    "text": "[cloud disabled] OPENAI_API_KEY not set",
+    "confidence": 0.9,
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    },
+    "sources": {
+      "Cloud LLM": true
+    }
+  },
+  "today nifty50 price": {
+    "source": "Cloud LLM",
+    "text": "[cloud disabled] OPENAI_API_KEY not set",
+    "confidence": 0.9,
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    },
+    "sources": {
+      "Cloud LLM": true
+    }
+  },
+  "explain black hole in 3 lines": {
+    "source": "Cloud LLM",
+    "text": "[cloud disabled] OPENAI_API_KEY not set",
+    "confidence": 0.9,
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    },
+    "sources": {
+      "Cloud LLM": true
+    }
+  },
+  "latest research on human brain": {
+    "source": "Safe Fallback",
+    "text": "This topic is evolving and requires up-to-date sources. Here is a reliable overview based on established knowledge.",
+    "meta": {}
+  },
+  "creposrayav01venvscriptsactivateps1": {
+    "source": "Local LLM",
+    "text": "The output you're seeing is a PowerShell activation script. Here's what it means:\n\n* `C:\\Repos\\Raya-v01\\venv`: This is the path to the virtual environment (venv) that you've created for your project, Raya-v01.\n* `\\Scripts`: Within this venv directory, there is a subdirectory called \"Scripts\".\n* `Activate.ps1`: This is a PowerShell script file (with a `.ps1` extension) located in the \"Scripts\" directory.\n\nWhen you run this command, PowerShell will execute the commands in the `Activate.ps1` script. The purpose of this script is likely to activate the virtual environment, making it available for use by your project.\n\nActivating a venv typically sets up the Python interpreter and other necessary modules, so that you can start coding and running your project without having to worry about installing them separately.\n\nHere's an example of what the `Activate.ps1` script might contain:\n\n```powershell\n# Set the path to the virtual environment\n$venvPath = \"C:\\Repos\\Raya-v01\\venv\"\n\n# Activate the venv\n& $venvPath\\Scripts\\activate.ps1\n```\n\nIn summary, running `& C:\\Repos\\Raya-v01\\venv\\Scripts\\Activate.ps1` activates the virtual environment for your project Raya-v01 in PowerShell.",
+    "meta": {}
+  },
+  "who is mahatma gandhi": {
+    "source": "Local LLM",
+    "text": "[local error] timeout",
+    "confidence": 0.9,
+    "meta": {}
+  },
+  "latest space research": {
+    "source": "Local LLM",
+    "text": "[local error] timeout",
+    "confidence": 0.9,
+    "meta": {}
+  },
+  "what is black hole": {
+    "source": "Wikipedia",
+    "text": "A black hole is an astronomical body so compact that its gravity prevents anything, including light, from escaping. Albert Einstein's theory of general relativity predicts that a sufficiently compact mass will form a black hole. The boundary of no escape is called the event horizon.",
+    "confidence": 0.9,
+    "meta": {}
+  },
+  "what is psychology": {
+    "source": "Local LLM",
+    "text": "Psychology is the scientific study of behavior and mental processes. It aims to understand individuals and groups by studying the underlying psychological processes and mechanisms that influence their thoughts, feelings, and behaviors.\n\nThe field of psychology encompasses a wide range of topics, including:\n\n1. **Cognitive psychology**: The study of mental processes such as perception, attention, memory, language, problem-solving, and decision-making.\n2. **Emotional psychology**: The study of emotions, motivation, and emotional regulation.\n3. **Social psychology**: The study of how people interact with others, including social influence, group dynamics, and interpersonal relationships.\n4. **Developmental psychology**: The study of human development across the lifespan, including cognitive, social, and emotional development.\n5. **Abnormal psychology**: The study of mental health disorders, such as anxiety, depression, and personality disorders.\n6. **Neuropsychology**: The study of the relationship between the brain and behavior, including the effects of brain damage or dysfunction on cognition and behavior.\n\nPsychologists use a variety of techniques to study behavior, including:\n\n1. **Surveys and questionnaires**: To collect data on people's thoughts, feelings, and behaviors.\n2. **Experiments**: To test hypotheses about behavior and mental processes.\n3. **Case studies**: To in-depth examine individual cases or groups.\n4. **Interviews**: To gather information through verbal interactions with individuals.\n\nThe goals of psychology include:\n\n1. **Understanding behavior**: To develop a deeper understanding of why people behave in certain ways.\n2. **Improving mental health**: To develop effective treatments and interventions for mental health disorders.\n3. **Promoting well-being**: To promote healthy behaviors, positive relationships, and overall well-being.\n\nPsychology has many practical applications in areas such as:\n\n1. **Mental health treatment**: Cognitive-behavioral therapy (CBT), psychodynamic therapy, and other forms of talk therapy.\n2. **Education**: Teaching methods, learning strategies, and educational psychology.\n3. **Workplace performance**: Employee motivation, training, and organizational behavior.\n4. **Relationships and family**: Marriage counseling, relationship dynamics, and family therapy.\n\nOverall, psychology is a fascinating field that seeks to understand the complexities of human behavior and mental processes, with the goal of promoting better understanding, treatment, and overall well-being.",
+    "confidence": 0.9,
+    "meta": {}
+  },
+  "latest research on cancer": {
+    "source": "Cloud LLM",
+    "text": "[cloud disabled] OPENAI_API_KEY not set",
+    "confidence": 0.9,
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "what os geothermal energy": {
+    "source": "Wikipedia",
+    "text": "Google Energy LLC is a subsidiary company of Alphabet Inc., which was created to reduce costs of energy consumption of the Google Group, and subsequently to produce and sell clean energy.  The division also allows it to take advantage of projects funded through the philanthropic Google.org.\n\n\n== Operations ==\nBy 2007 Google had invested a substantial amount of money in wind, solar, solar thermal, and geothermal projects, including a 1.6 MW solar installation pilot project at its headquarters.",
+    "confidence": 0.9,
+    "meta": {}
+  },
+  "what is dna": {
+    "source": "Unknown",
+    "text": "[local error] timeout",
+    "confidence": 0.9,
+    "meta": {}
+  },
+  "how can we increase brain power": {
+    "source": "Wikipedia",
+    "text": "The ten-percent-of-the-brain myth or ninety-percent-of-the-brain myth states that humans generally use only one-tenth (or some other small fraction) of their brains. It has been misattributed to many famous scientists and historical figures, notably Albert Einstein. By extrapolation, it is suggested that a person may 'harness' or 'unlock' this unused potential and increase their intelligence.",
+    "confidence": 0.9,
+    "meta": {}
+  },
+  "what is a dna": {
+    "source": "Safe Fallback",
+    "text": "Deoxyribonucleic acid (; DNA) is a polymer composed of two polynucleotide chains that coil around each other to form a double helix. The polymer carries genetic instructions for the development, functioning, growth and reproduction of all known organisms and many viruses. DNA and ribonucleic acid (RNA) are nucleic acids.",
+    "meta": {}
+  },
+  "in which year india got freedom": {
+    "source": "Safe Fallback",
+    "text": "India gained independence from British colonial rule on August 15, 1947.",
+    "meta": {}
+  },
+  "which year india lifted 1st world cup in cricket": {
+    "source": "Safe Fallback",
+    "text": "I think there may be some confusion. India has not won a Cricket World Cup, let alone the first-ever one.\n\nThe first ICC Cricket World Cup was held in 1975 in England, and it was won by West Indies.\n\nIndia did win its first Cricket World Cup in 1983 under the captaincy of Kapil Dev.",
+    "meta": {}
+  },
+  "what is the second india won icc cricket world cup": {
+    "source": "Safe Fallback",
+    "text": "India has not yet won two ICC Cricket World Cups. However, India did win the 1983 ICC Cricket World Cup under the captaincy of Kapil Dev.\n\nBut, if you are referring to a recent tournament, the 2011 ICC Cricket World Cup was won by India under the captaincy of MS Dhoni.",
+    "meta": {}
+  },
+  "what was the gdp of west bengal was in the year of 2011": {
+    "source": "Safe Fallback",
+    "text": "I couldn't find the exact GDP of West Bengal for the year 2011. However, I can provide some information on the GDP of West Bengal for the years around 2011.\n\nAccording to the data from the Government of India's Ministry of Statistics and Programme Implementation, the state domestic product (SDP) of West Bengal for the financial years:\n\n- 2009-10: ₹ 3,22,955 crore (approximately $45 billion USD at 2009 exchange rates)\n- 2010-11: ₹ 3,41,449 crore (approximately $48.4 billion USD at 2010 exchange rates)\n- 2011-12: ₹ 3,62,479 crore (approximately $52.2 billion USD at 2011 exchange rates)\n\nPlease note that these figures might not be the exact GDP of West Bengal for 2011, as GDP data can be calculated in different ways and may vary depending on the source. Additionally, these figures represent state domestic product (SDP) rather than gross domestic product (GDP).\n\nIf you need more information or a more specific answer, I recommend checking with official sources such as the Reserve Bank of India",
+    "meta": {}
+  },
+  "what was the gdp of west bengal was in the year of 2025": {
+    "source": "Safe Fallback",
+    "text": "I don't have information about the GDP of West Bengal for the year 2025. As my knowledge cutoff is 01 March 2023, I do not have real-time data or projections beyond that date.\n\nHowever, I can provide you with the GDP data for West Bengal for previous years:\n\n* 2020-21: ₹3.58 lakh crore (approximately $45 billion USD)\n* 2019-20: ₹3.43 lakh crore (approximately $42 billion USD)\n\nPlease note that these figures are subject to revision and may not reflect the actual GDP of West Bengal for the year 2025.\n\nIf you're looking for more up-to-date information, I recommend checking with reliable sources such as the Reserve Bank of India or the Government of West Bengal's official website.",
+    "meta": {}
+  },
+  "gdp of india": {
+    "source": "Local LLM",
+    "text": "The GDP (Gross Domestic Product) of India is a subject of change, and I'll provide you with the most recent data available up to my knowledge cutoff in December 2023.\n\nAs per the World Bank and the Reserve Bank of India (RBI), the estimated GDP of India for the fiscal year 2022-23 was:\n\n* Nominal GDP: ₹ 3,39,69,411 crore (approximately $45 billion USD)\n* Constant (2011-12) GDP at factor costs: ₹ 32,71,851 crore (approximately $41.4 billion USD)\n\nBreaking it down further, the GDP of India can be categorized into three main sectors:\n\n1. **Agriculture**: The sector accounts for approximately 18% of the country's GDP and employs around 50% of its workforce.\n2. **Industry**: This sector contributes about 30% to the country's GDP and employs around 20% of the workforce.\n3. **Services**: Services account for around 52% of India's GDP, with the finance, insurance, real estate, and tourism sectors being significant contributors.\n\nPlease note that these figures are estimates and may have changed since my knowledge cutoff date. For more recent data or updates, I recommend checking reputable sources such as the RBI, World Bank, or other economic news outlets.",
+    "meta": {}
+  },
+  "how many planets are there in our solar system": {
+    "source": "Safe Fallback",
+    "text": "This topic is evolving and requires up-to-date sources. Here is a reliable overview based on established knowledge.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "how many bones are in human body": {
+    "source": "Safe Fallback",
+    "text": "This topic is evolving and requires up-to-date sources. Here is a reliable overview based on established knowledge.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "explain me evolution btiefly": {
+    "source": "Safe Fallback",
+    "text": "This topic is evolving and requires up-to-date sources. Here is a reliable overview based on established knowledge.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.1
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "why charles darwin is famous": {
+    "source": "Safe Fallback",
+    "text": "This topic is evolving and requires up-to-date sources. Here is a reliable overview based on established knowledge.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "what is the written date of bible": {
+    "source": "Wikipedia",
+    "text": "Some of the oldest surviving Hebrew Bible manuscripts, the Dead Sea Scrolls, date to c. the 2nd century BCE. Some of these scrolls are presently stored at the Shrine of the Book in Jerusalem. The oldest text of the entire Christian Bible, including the New Testament, is the Codex Sinaiticus dating from the 4th century CE, with its Old Testament a copy of a Greek translation known as the Septuagint. The oldest extant manuscripts of the vocalized Masoretic Text date to the 9th century CE. With the exception of a few biblical sections in the Nevi'im, virtually no Old Testament biblical text is contemporaneous with the events it describes.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "who was jeffery epstein": {
+    "source": "Safe Fallback",
+    "text": "This topic is evolving and requires up-to-date sources. Here is a reliable overview based on established knowledge.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "how many bones we have in human body": {
+    "source": "Local LLM",
+    "text": "The adult human body has a total of 206 bones. This number can vary slightly from person to person, as some individuals may have extra or missing bones due to various genetic or developmental conditions.\n\nHere's a breakdown of the 206 bones in the adult human body:\n\n* Skull: 22 bones\n* Face: 14 bones\n* Vertebral column: 33 bones (7 cervical, 12 thoracic, 5 lumbar, 5 sacral, and 4 coccygeal)\n* Ribcage: 24 bones\n* Upper limbs: 64 bones (scapulae, humeri, radii, ulnae, carpals, metacarpals, phalanges)\n* Pelvis: 4 bones\n* Lower limbs: 64 bones (femora, patellae, tibiae, fibulae, tarsals, metatarsals, phalanges)\n\nIt's worth noting that the number of bones in the human body changes throughout life. At birth, the number of bones is around 300, but as we grow and develop, some of these bones fuse together, resulting in the adult total of 206 bones.",
+    "meta": {}
+  },
+  "is dinausaurs really exist": {
+    "source": "Safe Fallback",
+    "text": "This topic is evolving and requires up-to-date sources. Here is a reliable overview based on established knowledge.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.1
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "latest research on cosmology": {
+    "source": "Safe Fallback",
+    "text": "This topic is evolving and requires up-to-date sources. Here is a reliable overview based on established knowledge.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ],
+        [
+          "arxiv",
+          0.5
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "what is a supernova": {
+    "source": "Wikipedia",
+    "text": "A supernova (pl.: supernovae) is a powerful and luminous explosion of a star. A supernova occurs during the last evolutionary stages of a massive star, or when a white dwarf is triggered into runaway nuclear fusion. The original object, called the progenitor, either collapses to a neutron star or black hole, or is completely destroyed to form a diffuse nebula.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "explaine me evolution briefly": {
+    "source": "Local LLM",
+    "text": "Here's a brief overview of the theory of evolution:\n\n**What is Evolution?**\n\nEvolution is the scientifically supported explanation for how living organisms change and adapt over time. It proposes that all species share a common ancestor and have evolved through a process of natural selection, genetic drift, mutation, and gene flow.\n\n**Key Principles:**\n\n1. **Variation**: All individuals within a population exhibit genetic variation, resulting in differences in traits such as height, eye color, or shape.\n2. **Heritability**: These variations are passed on from one generation to the next through inheritance of genes.\n3. **Adaptation**: As environments change, natural selection favors individuals with traits that enhance their survival and reproduction.\n4. **Selection**: The best-adapted individuals reproduce more successfully, passing on their advantageous traits to future generations.\n\n**Process of Evolution:**\n\n1. **Mutation**: Genetic changes occur due to errors during DNA replication or exposure to environmental factors like radiation.\n2. **Genetic Drift**: Random events can lead to changes in the frequency of genes within a population.\n3. **Gene Flow**: Individuals with new traits migrate into a population, introducing genetic variation.\n4. **Natural Selection**: The environment selects for favorable traits, leading to an increase in their representation in the population.\n\n**Evidence Supporting Evolution:**\n\n1. **Fossil Record**: Transitional fossils and gradual changes in species over time.\n2. **Comparative Anatomy**: Similarities and homologies between different organisms suggest a common ancestor.\n3. **Molecular Biology**: DNA and protein sequences reveal evolutionary relationships between organisms.\n\nEvolution is an ongoing process that continues to shape the diversity of life on Earth. It's a fundamental concept in biology and has been extensively tested and supported by scientific evidence.",
+    "meta": {}
+  },
+  "why chrles darwin is famous": {
+    "source": "Safe Fallback",
+    "text": "This topic is evolving and requires up-to-date sources. Here is a reliable overview based on established knowledge.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.1
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "how many bones are there in human body": {
+    "source": "Local LLM",
+    "text": "There are 206 bones in the adult human body. However, it's worth noting that the number of bones can vary slightly from person to person, and it's not uncommon for some people to have a few extra or missing bones.\n\nWhen we're born, we have around 300 bones, but as we grow and develop, many of these bones fuse together, resulting in the adult number of 206. The process of bone fusion is called ossification, and it typically occurs during childhood and adolescence.\n\nHere's a rough breakdown of how many bones are present at different stages of human development:\n\n* Newborn: around 300 bones\n* Infancy: around 270-280 bones\n* Childhood: around 240-250 bones\n* Adolescence: around 220-230 bones\n* Adulthood: around 206 bones\n\nIt's interesting to note that some people may have extra or missing bones due to various genetic or developmental conditions. For example, some people with a condition called hyperostosis have an extra bone in their skull, while others with a condition called osteogenesis imperfecta may have fragile bones that are prone to breaking.\n\nOverall, the adult human body is made up of 206 bones, which work together to provide support, movement, and protection for our vital organs.",
+    "meta": {}
+  },
+  "is dinausaurs really existed": {
+    "source": "Safe Fallback",
+    "text": "This topic is evolving and requires up-to-date sources. Here is a reliable overview based on established knowledge.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.1
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "did dinosaurs existed": {
+    "source": "Safe Fallback",
+    "text": "This topic is evolving and requires up-to-date sources. Here is a reliable overview based on established knowledge.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "how many wars did india fought from 1947": {
+    "source": "Local LLM",
+    "text": "India has been involved in several wars and military conflicts since its independence in 1947. Here are some of the notable wars and conflicts that India has fought:\n\n1. Indo-Pakistani War (1947-1948): This was a conflict between India and Pakistan, which had recently gained independence from British rule.\n2. Indo-Pakistani War (1965): Another conflict with Pakistan, this time over the disputed region of Kashmir.\n3. Indo-China War (1962): A border dispute with China that resulted in a brief but intense war.\n\nIndia has also been involved in several other conflicts and wars, including:\n\n* Sino-Indian War (1967) - a border dispute with China\n* Bangladesh Liberation War (1971) - India supported the independence of Bangladesh from Pakistan\n* Indo-Pakistani War (1971) - a conflict between India and Pakistan over Kashmir\n* Siachen Glacier Conflict (1984-1985) - a conflict between India and Pakistan over the disputed region of Siachen Glacier\n\nHowever, if we consider only major wars that resulted in significant human casualties or territorial gains, India has been involved in:\n\n* Indo-Pakistani War (1965): This war resulted in a ceasefire and the signing of the Tashkent Agreement.\n* Bangladesh Liberation War (1971): India played a significant role in supporting the independence of Bangladesh from Pakistan.\n* Indo-China War (1962): Although India was defeated, it marked an important period in Sino-Indian relations.\n\nOverall, India has been involved in at least 6 major wars and conflicts since its independence in 1947.",
+    "meta": {}
+  },
+  "explain me white revolution in india": {
+    "source": "Safe Fallback",
+    "text": "This topic is evolving and requires up-to-date sources. Here is a reliable overview based on established knowledge.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "what is quantum computing": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nA quantum computer is a (real or theoretical) computer that exploits superposed and entangled states. Quantum computers can be viewed as sampling from quantum systems that evolve in ways that may be described as operating on an enormous number of possibilities simultaneously, though still subject to strict computational constraints.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "latest ai research 2025": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nMistral AI SAS (French: [mistʁal]) is a French artificial intelligence (AI) company, headquartered in Paris. Founded in 2023, it has open-weight large language models (LLMs), with both open-source and proprietary AI models.\n\nResearch:\nMeasuring Mid-2025 LLM-Assistance on Novice Performance in Biology (2026-02-18T18:51:28Z)\nhttps://arxiv.org/abs/2602.16703v1\nBenchmarking Large Language Models on Answering and Explaining Challenging Medical Questions (2026-02-18T18:50:32Z)\nhttps://arxiv.org/abs/2402.18060v6\nAdvancing Averaged Primer Vector Theory with Bang-Bang Control and Eclipsing (2026-02-18T18:47:34Z)\nhttps://arxiv.org/abs/2505.11660v3",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ],
+        [
+          "arxiv",
+          0.5
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "explain photosynthesis": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nPhotosynthesis ( FOH-tə-SINTH-ə-sis) is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert light energy — typically from sunlight — into the chemical energy necessary to fuel their metabolism. The term photosynthesis usually refers to oxygenic photosynthesis, a process that releases oxygen as a byproduct of water splitting.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "what is darwinism": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nDarwinism is a term used to describe a theory of biological evolution developed by the English naturalist Charles Darwin (1809–1882) and his contemporaries. The theory states that all species of organisms arise and develop through the natural selection of small, inherited variations that increase the individual's ability to compete, survive, and reproduce.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "if y3 is equal to 999 then y is equal to what": {
+    "source": "Local LLM",
+    "text": "To find the value of 'y', we need to isolate it on one side of the equation.\n\nGiven: y3 = 999\n\nTake the cube root of both sides:\n\ny = ∛(999)\n\nUsing a calculator, we get:\n\ny ≈ 9.97 (approximately)",
+    "meta": {}
+  },
+  "if 10000 becomes 156000 then what percentage growth it has": {
+    "source": "Math Engine",
+    "text": "Initial value: 10,000\nFinal value: 156,000\nPercentage growth: 1460.00%",
+    "meta": {}
+  },
+  "what is 3 times 3456": {
+    "source": "Local LLM",
+    "text": "3 x 3456 = 10368",
+    "meta": {}
+  },
+  "what is the square root of 144": {
+    "source": "Math Engine",
+    "text": "12",
+    "meta": {}
+  },
+  "who invented the telephone": {
+    "source": "Local LLM",
+    "text": "The invention of the telephone is a bit complex, as it involved several individuals contributing to its development over time. While Alexander Graham Bell is often credited with inventing the first practical telephone, there were other researchers and inventors who worked on similar concepts before him.\n\nSome key players in the development of the telephone include:\n\n1. Antonio Meucci (1808-1889): An Italian inventor who developed a \"talking telegraph\" that allowed for real-time voice communication over wires in the 1840s.\n2. Elisha Gray (1835-1901): An American inventor who patented an electrical device for transmitting sound over wires on February 14, 1876, just hours after Alexander Graham Bell filed his patent application.\n3. Johann Philipp Reis (1834-1874): A German inventor who developed a device that could transmit sound over wires in the 1860s.\n\nHowever, it was Alexander Graham Bell who is often credited with inventing the first practical telephone. He patented his design on March 7, 1876, and demonstrated the device publicly for the first time on March 10, 1876. Bell's design used a diaphragm, a coil of wire, and a magnetic field to transmit sound waves over wires.\n\nDespite the controversy surrounding Bell's patent, he is still widely credited with inventing the telephone, and his legacy has endured as one of the most influential figures in the history of telecommunications.\n\nIt's worth noting that there is ongoing debate among historians about the true origins of the telephone, with some arguing that Meucci or Gray may have invented the device first. However, Bell's contributions to the development of the telephone are widely recognized, and he remains a celebrated figure in the history of science and technology.",
+    "meta": {}
+  },
+  "253": {
+    "source": "Math Engine",
+    "text": "Result: 17",
+    "meta": {}
+  },
+  "23": {
+    "source": "Math Engine",
+    "text": "Initial value: 2\nFinal value: 3\nPercentage growth: 50.00%",
+    "meta": {}
+  },
+  "2x 4 10": {
+    "source": "Math Engine",
+    "text": "Solution for x: [3]",
+    "meta": {}
+  },
+  "2x410": {
+    "source": "Math Engine",
+    "text": "[3]",
+    "meta": {}
+  },
+  "y3 999": {
+    "source": "Math Engine",
+    "text": "Solution for y: [3*37**(1/3), -3*37**(1/3)/2 - 3*sqrt(3)*37**(1/3)*I/2, -3*37**(1/3)/2 + 3*sqrt(3)*37**(1/3)*I/2]",
+    "meta": {}
+  },
+  "y3": {
+    "source": "Local LLM",
+    "text": "The formula for y^3 is:\n\ny³ = (y²) × y",
+    "meta": {}
+  },
+  "2x 4": {
+    "source": "Local LLM",
+    "text": "It looks like you want me to evaluate the expression \"2x + 4\". Unfortunately, I don't have enough information to do so.\n\nCould you please provide more context or specify what value of x you'd like to substitute into the expression?",
+    "meta": {}
+  },
+  "2x4": {
+    "source": "Math Engine",
+    "text": "Result: 8*x",
+    "meta": {}
+  },
+  "if i put 10000 rupees in bitcoin by 2012 how much it would value now at 2026": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nSorry, I couldn't find an answer.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.1
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "2 5 3": {
+    "source": "Math Engine",
+    "text": "Result: 17",
+    "meta": {}
+  },
+  "multiply it": {
+    "source": "Local LLM",
+    "text": "I don't have any numbers to multiply. Can you please provide a number or two for me to multiply?",
+    "meta": {}
+  },
+  "2 and 6": {
+    "source": "Local LLM",
+    "text": "The numbers 2 and 6 have several interesting properties.\n\nOne possible interpretation is that you might be thinking of the number 8, which is the sum of 2 + 6. However, if you're looking for a different connection between 2 and 6, could you provide more context or information about what you're trying to understand or calculate?",
+    "meta": {}
+  },
+  "248": {
+    "source": "Math Engine",
+    "text": "Result: 34",
+    "meta": {}
+  },
+  "divide it": {
+    "source": "Local LLM",
+    "text": "I don't see anything to divide. Please provide the text or number you'd like me to divide, and I'll be happy to assist!",
+    "meta": {}
+  },
+  "who was mahatma gabndhi": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nSorry, I couldn't find an answer.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.1
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "who was the first prime minister of india": {
+    "source": "Local LLM",
+    "text": "The first Prime Minister of India was Jawaharlal Nehru. He served as the Prime Minister from August 15, 1947, to May 27, 1964. Prior to becoming Prime Minister, Nehru served as the country's first Deputy Prime Minister under Mahatma Gandhi and later became the leader of the Indian National Congress.\n\nHowever, it is worth noting that V.P. Singh held the office of Prime Minister for a brief period from June 2, 1989, to November 10, 1990, but his term was not recognized as valid by the Indian government due to a parliamentary deadlock.\n\nIn India's constitutional history, the title \"Prime Minister\" is not explicitly defined, and it was initially used informally. The title of Prime Minister was officially adopted in 1953 with the promulgation of the Indian Constitution (First Amendment), which stated that the President would appoint the leader of the majority party or coalition as the Prime Minister.\n\nJawaharlal Nehru played a significant role in India's early years, and his leadership during the country's transition to independence is still remembered fondly by many Indians.",
+    "meta": {}
+  },
+  "when did he died": {
+    "source": "Local LLM",
+    "text": "I don't have any information about a specific person who has passed away. Could you please provide more context or specify which person you are referring to? I'll do my best to help.",
+    "meta": {}
+  },
+  "100 to 120": {
+    "source": "Math Engine",
+    "text": "Initial value: 100\nFinal value: 120\nPercentage growth: 20.00%",
+    "meta": {}
+  },
+  "20 of 50": {
+    "source": "Math Engine",
+    "text": "Initial value: 20\nFinal value: 50\nPercentage growth: 150.00%",
+    "meta": {}
+  },
+  "what is 20 of 150": {
+    "source": "Local LLM",
+    "text": "To find 20% of 150, you can multiply 150 by 0.20 (which is the decimal equivalent of 20%).\n\n150 x 0.20 = 30\n\nSo, 20% of 150 is 30.",
+    "meta": {}
+  },
+  "22": {
+    "source": "Math Engine",
+    "text": "4",
+    "meta": {}
+  },
+  "105": {
+    "source": "Local LLM",
+    "text": "It looks like you're giving me a code.\n\n\"10-5\" is a common code phrase that means \"all clear\" or \"mission accomplished.\" It's often used in military and law enforcement contexts to indicate that a situation has been resolved or a task has been completed.\n\nIs there anything else I can help you with?",
+    "meta": {}
+  },
+  "73": {
+    "source": "Math Engine",
+    "text": "{'result': 21}",
+    "meta": {}
+  },
+  "204": {
+    "source": "Math Engine",
+    "text": "{'result': 5.0}",
+    "meta": {}
+  },
+  "2569": {
+    "source": "Math Engine",
+    "text": "{'result': 9.4}",
+    "meta": {}
+  },
+  "17": {
+    "source": "Math Engine",
+    "text": "{'result': 7}",
+    "meta": {}
+  },
+  "157": {
+    "source": "Math Engine",
+    "text": "{'result': 105}",
+    "meta": {}
+  },
+  "divide 20 with 200": {
+    "source": "Local LLM",
+    "text": "20 ÷ 200 = 0.1",
+    "meta": {}
+  },
+  "what is the 76 of 100": {
+    "source": "Local LLM",
+    "text": "To find 7.6% of 100, you can multiply 100 by 0.076 (since 7.6% = 7.6/100 = 0.076).\n\n100 x 0.076 = 7.6",
+    "meta": {}
+  },
+  "76 of 100": {
+    "source": "Local LLM",
+    "text": "To convert 7.6 to a percentage, you can multiply it by 100.\n\n7.6 x 100 = 760%\n\nSo, 7.6 is equal to 7.6%.",
+    "meta": {}
+  },
+  "what is a shadow": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nThe Shadow of What Was Lost is a 2014 high fantasy novel, the debut novel by Australian author James Islington. It is the first book in The Licanius Trilogy, followed by An Echo of Things to Come and The Light of All That Falls.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "where pyramids are located": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nThe Egyptian pyramids are ancient masonry structures located in Egypt. Most were built as tombs for the pharaohs and their consorts during the Old and Middle Kingdom periods.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "35": {
+    "source": "Math Engine",
+    "text": "{'result': 15.0}",
+    "meta": {}
+  },
+  "965958": {
+    "source": "Math Engine",
+    "text": "{'result': 924470.0}",
+    "meta": {}
+  },
+  "235": {
+    "source": "Math Engine",
+    "text": "11",
+    "meta": {}
+  },
+  "2 9": {
+    "source": "Math Engine",
+    "text": "{'result': 11.0}",
+    "meta": {}
+  },
+  "234": {
+    "source": "Local LLM",
+    "text": "To evaluate this expression, we need to follow the order of operations (PEMDAS):\n\n1. Evaluate the expression inside the parentheses: 2+3 = 5\n2. Multiply the result by 4: 5 * 4 = 20\n\nSo the final answer is: 20",
+    "meta": {}
+  },
+  "232": {
+    "source": "Math Engine",
+    "text": "{'result': 25.0}",
+    "meta": {}
+  },
+  "sqrt16": {
+    "source": "Math Engine",
+    "text": "4.00000000000000",
+    "meta": {}
+  },
+  "357": {
+    "source": "Math Engine",
+    "text": "38",
+    "meta": {}
+  },
+  "297": {
+    "source": "Math Engine",
+    "text": "2.5714285714285716",
+    "meta": {}
+  },
+  "298": {
+    "source": "Math Engine",
+    "text": "26",
+    "meta": {}
+  },
+  "278": {
+    "source": "Math Engine",
+    "text": "3",
+    "meta": {}
+  },
+  "288": {
+    "source": "Math Engine",
+    "text": "2",
+    "meta": {}
+  },
+  "sin45": {
+    "source": "Math Engine",
+    "text": "0.707106781186548",
+    "meta": {}
+  },
+  "solve x2 5x 6": {
+    "source": "Local LLM",
+    "text": "To solve the quadratic equation x^2 + 5x + 6, we can use factoring, completing the square, or the quadratic formula.\n\nUsing factoring, we can rewrite the equation as:\n\nx^2 + 5x + 6 = (x + 2)(x + 3) = 0\n\nThis tells us that either (x + 2) = 0 or (x + 3) = 0.\n\nSolving for x, we get:\n\nx + 2 = 0 --> x = -2\n\nx + 3 = 0 --> x = -3\n\nTherefore, the solutions to the equation are x = -2 and x = -3.",
+    "meta": {}
+  },
+  "sin 45": {
+    "source": "Math Engine",
+    "text": "0.707106781186548",
+    "meta": {}
+  },
+  "integrate x2": {
+    "source": "Math Engine",
+    "text": "x**3/3",
+    "meta": {}
+  },
+  "x33": {
+    "source": "Local LLM",
+    "text": "x^3/3 can be solved using the power rule of differentiation.",
+    "meta": {}
+  },
+  "limit sinxx": {
+    "source": "Math Engine",
+    "text": "1",
+    "meta": {}
+  },
+  "3987": {
+    "source": "Math Engine",
+    "text": "28",
+    "meta": {}
+  },
+  "differentiate x3": {
+    "source": "Math Engine",
+    "text": "3*x**2",
+    "meta": {}
+  },
+  "3x2": {
+    "source": "Math Engine",
+    "text": "3*x**2",
+    "meta": {}
+  },
+  "38": {
+    "source": "Math Engine",
+    "text": "24",
+    "meta": {}
+  },
+  "398": {
+    "source": "Math Engine",
+    "text": "-69",
+    "meta": {}
+  },
+  "50 of 20": {
+    "source": "Math Engine",
+    "text": "Initial value: 50\nFinal value: 20\nPercentage growth: -60.00%",
+    "meta": {}
+  },
+  "what is 20 of 50": {
+    "source": "Local LLM",
+    "text": "20% of 50 is:\n\n50 x 0.20 = 10\n\nSo, 20% of 50 is 10.",
+    "meta": {}
+  },
+  "2x": {
+    "source": "Math Engine",
+    "text": "Invalid mathematical expresssion",
+    "meta": {}
+  },
+  "sqrt 16": {
+    "source": "Math Engine",
+    "text": "4.00000000000000",
+    "meta": {}
+  },
+  "sinx": {
+    "source": "Math Engine",
+    "text": "sin(x)",
+    "meta": {}
+  },
+  "2x1": {
+    "source": "Math Engine",
+    "text": "2*x + 2",
+    "meta": {}
+  },
+  "solve 2x4 10": {
+    "source": "Local LLM",
+    "text": "To solve for x, we need to isolate the variable x.\n\n2x + 4 = 10\n\nSubtract 4 from both sides:\n\n2x = 10 - 4\n2x = 6\n\nDivide both sides by 2:\n\nx = 6 / 2\nx = 3\n\nTherefore, the value of x is 3.",
+    "meta": {}
+  },
+  "factor x2 2x1": {
+    "source": "Local LLM",
+    "text": "To factor the expression x^2 + 2x + 1, we can use the factoring method for quadratic expressions.\n\nThe expression x^2 + 2x + 1 can be factored as:\n\nx^2 + 2x + 1 = (x + 1)(x + 1)\n\n= (x + 1)^2\n\nSo, the factored form of the expression x^2 + 2x + 1 is (x + 1)^2.",
+    "meta": {}
+  },
+  "expand x12": {
+    "source": "Local LLM",
+    "text": "To expand (x+1)^2, we can use the formula for the square of a binomial:\n\n(a+b)^2 = a^2 + 2ab + b^2\n\nIn this case, a = x and b = 1.\n\nSo, (x+1)^2 = x^2 + 2(x)(1) + 1^2\n\n= x^2 + 2x + 1\n\nTherefore, the expanded form of (x+1)^2 is x^2 + 2x + 1.",
+    "meta": {}
+  },
+  "52x": {
+    "source": "Math Engine",
+    "text": "52*x",
+    "meta": {}
+  },
+  "x12": {
+    "source": "Math Engine",
+    "text": "(x + 1)**2",
+    "meta": {}
+  },
+  "solve 2x410": {
+    "source": "Math Engine",
+    "text": "[3]",
+    "meta": {}
+  },
+  "factor x22x1": {
+    "source": "Math Engine",
+    "text": "(x + 1)**2",
+    "meta": {}
+  },
+  "cosx": {
+    "source": "Math Engine",
+    "text": "cos(x)",
+    "meta": {}
+  },
+  "tan5": {
+    "source": "Math Engine",
+    "text": "-3.38051500624659",
+    "meta": {}
+  },
+  "sqrtx": {
+    "source": "Math Engine",
+    "text": "sqrt(x)",
+    "meta": {}
+  },
+  "sqrt64": {
+    "source": "Math Engine",
+    "text": "8",
+    "meta": {}
+  },
+  "x2": {
+    "source": "Math Engine",
+    "text": "x**2",
+    "meta": {}
+  },
+  "20 percent of 100": {
+    "source": "Math Engine",
+    "text": "Initial value: 20\nFinal value: 100\nPercentage growth: 400.00%",
+    "meta": {}
+  },
+  "15 of 100 what percentage": {
+    "source": "Local LLM",
+    "text": "To find the percentage, divide 15 by 100 and multiply by 100.\n\n15 ÷ 100 = 0.15\n0.15 × 100 = 15%\n\nSo, 15 out of 100 is 15%.",
+    "meta": {}
+  },
+  "05": {
+    "source": "Math Engine",
+    "text": "5",
+    "meta": {}
+  },
+  "9875": {
+    "source": "Math Engine",
+    "text": "20.2",
+    "meta": {}
+  },
+  "sin90": {
+    "source": "Math Engine",
+    "text": "Invalid mathematical expression",
+    "meta": {}
+  },
+  "solver 3x515": {
+    "source": "Safe Fallback",
+    "text": "This topic is evolving and requires up-to-date sources. Here is a reliable overview based on established knowledge.",
+    "meta": {
+      "candidates": [],
+      "best_source": null
+    }
+  },
+  "solve 3x2515": {
+    "source": "Math Engine",
+    "text": "[5/3]",
+    "meta": {}
+  },
+  "20 of 100": {
+    "source": "Math Engine",
+    "text": "Initial value: 20\nFinal value: 100\nPercentage growth: 400.00%",
+    "meta": {}
+  },
+  "85 of 290": {
+    "source": "Local LLM",
+    "text": "To find 85% of 290, you can multiply 290 by 0.85 (since 85% is the same as 0.85).\n\n290 x 0.85 = 247.5\n\nSo, 85% of 290 is 247.5.",
+    "meta": {}
+  },
+  "cos45": {
+    "source": "Math Engine",
+    "text": "0.525321988817730",
+    "meta": {}
+  },
+  "best youtube channels in india": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nYouTube, formerly named YouTube Spotlight, is the official YouTube channel for the American video-sharing platform of the same name, spotlighting videos and events on the platform. Events shown on the channel include YouTube Comedy Week and the YouTube Music Awards.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "latest research on renewable energy": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nRenewable energy in Australia is based mainly on biomass, solar, wind, and hydro generation technologies. Over a third of all electricity generated in Australia is now from renewable sources, a proportion that is increasing in line with global trends .",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "expand x14": {
+    "source": "Math Engine",
+    "text": "x**4 + 4*x**3 + 6*x**2 + 4*x + 1",
+    "meta": {}
+  },
+  "simplify sinx2 cosx2": {
+    "source": "Math Engine",
+    "text": "1",
+    "meta": {}
+  },
+  "solve x25x60": {
+    "source": "Math Engine",
+    "text": "[2, 3]",
+    "meta": {}
+  },
+  "28": {
+    "source": "Math Engine",
+    "text": "10",
+    "meta": {}
+  },
+  "simplify sinx2cosx2": {
+    "source": "Math Engine",
+    "text": "1",
+    "meta": {}
+  },
+  "x25x60": {
+    "source": "Math Engine",
+    "text": "[2, 3]",
+    "meta": {}
+  },
+  "cos60": {
+    "source": "Math Engine",
+    "text": "0.500000000000000",
+    "meta": {}
+  },
+  "tan45": {
+    "source": "Math Engine",
+    "text": "1.00000000000000",
+    "meta": {}
+  },
+  "sinpi2": {
+    "source": "Math Engine",
+    "text": "1.00000000000000",
+    "meta": {}
+  },
+  "cospi": {
+    "source": "Math Engine",
+    "text": "-1.00000000000000",
+    "meta": {}
+  },
+  "sinx2 cosx2": {
+    "source": "Math Engine",
+    "text": "1.00000000000000",
+    "meta": {}
+  },
+  "xy": {
+    "source": "Math Engine",
+    "text": "x + y",
+    "meta": {}
+  },
+  "x2 y3": {
+    "source": "Math Engine",
+    "text": "x**2 + y**3",
+    "meta": {}
+  },
+  "2x 3y": {
+    "source": "Math Engine",
+    "text": "2*x + 3*y",
+    "meta": {}
+  },
+  "solve 2y 4 10": {
+    "source": "Local LLM",
+    "text": "To solve for y, we need to isolate the variable y.\n\nFirst, subtract 4 from both sides of the equation:\n\n2y + 4 - 4 = 10 - 4\n2y = 6\n\nNext, divide both sides by 2:\n\n(2y) / 2 = 6 / 2\ny = 3\n\nTherefore, the solution is y = 3.",
+    "meta": {}
+  },
+  "expand xy2": {
+    "source": "Math Engine",
+    "text": "x**2 + 2*x*y + y**2",
+    "meta": {}
+  },
+  "factor x2 2xy y2": {
+    "source": "Math Engine",
+    "text": "(x + y)**2",
+    "meta": {}
+  },
+  "what is the update of israel iran war": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nSorry, I couldn't find an answer.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.1
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "who is the founder of microsoft": {
+    "source": "Local LLM",
+    "text": "The founders of Microsoft are:\n\n1. Bill Gates\n2. Paul Allen\n\nThey co-founded Microsoft on April 4, 1975.",
+    "meta": {}
+  },
+  "what is 22": {
+    "source": "Local LLM",
+    "text": "2 + 2 = 4",
+    "meta": {}
+  },
+  "29898": {
+    "source": "Math Engine",
+    "text": "82",
+    "meta": {}
+  },
+  "sqrt 32": {
+    "source": "Math Engine",
+    "text": "5.65685424949238",
+    "meta": {}
+  },
+  "x y": {
+    "source": "Math Engine",
+    "text": "x + y",
+    "meta": {}
+  },
+  "x2 y2": {
+    "source": "Math Engine",
+    "text": "x**2 + y**2",
+    "meta": {}
+  },
+  "diifferentiate xy": {
+    "source": "Math Engine",
+    "text": "Invalid mathematical expression",
+    "meta": {}
+  },
+  "differentiate xy": {
+    "source": "Math Engine",
+    "text": "Invalid mathematical expression",
+    "meta": {}
+  },
+  "2x515": {
+    "source": "Math Engine",
+    "text": "[5]",
+    "meta": {}
+  },
+  "3y24": {
+    "source": "Math Engine",
+    "text": "[2]",
+    "meta": {}
+  },
+  "x25x6 0": {
+    "source": "Math Engine",
+    "text": "[2, 3]",
+    "meta": {}
+  },
+  "x2y2": {
+    "source": "Math Engine",
+    "text": "x**2 + y**2",
+    "meta": {}
+  },
+  "what is the capital of australia": {
+    "source": "Local LLM",
+    "text": "The capital of Australia is Canberra.",
+    "meta": {}
+  },
+  "what is cjp protest in india": {
+    "source": "Local LLM",
+    "text": "CJP stands for Common Jolt Public, a non-governmental organization (NGO) in India that focuses on media and human rights issues. The CJP Protest is an ongoing movement initiated by the organization to highlight the plight of Indian journalists and media workers who face threats, violence, and harassment while working on sensitive and investigative stories.\n\nThe CJP Protest began in 2017, when several Indian journalists were attacked or threatened for their reporting on high-profile cases, including the alleged sexual abuse of a minor girl in Delhi. The organization's founder, Sabeena Falconi, decided to take up the case and started documenting the struggles faced by Indian journalists.\n\nThe CJP Protest has been focused on highlighting the following issues:\n\n1. Journalist safety: Many Indian journalists have been attacked or killed while working on sensitive stories.\n2. Media freedom: The government has imposed restrictions on media freedom, including blocking news websites and arresting journalists who report on sensitive topics.\n3. Investigative journalism: Investigative journalists are often targeted by the government and other powerful interests for their work.\n\nThe CJP Protest has been marked by various campaigns, including:\n\n1. #JusticeForSaba: A campaign to raise awareness about the case of Saba Siddiqui, a journalist who was attacked in Delhi.\n2. #FreeShantanu: A campaign to free Shantanu Dasgupta, a journalist who was arrested for reporting on a high-profile corruption case.\n3. #EndMediaViolence: A campaign to end violence against Indian journalists and media workers.\n\nThe CJP Protest has received support from various sections of society, including human rights groups, activists, and some politicians. The organization has also partnered with international organizations, such as the Committee to Protect Journalists (CPJ), to amplify its message.\n\nOverall, the CJP Protest is a critical movement that highlights the struggles faced by Indian journalists and media workers in a country where freedom of expression is often curtailed.",
+    "meta": {}
+  },
+  "what is cockroach janata party": {
+    "source": "Local LLM",
+    "text": "I couldn't find any information on a political party called \"Cockroach Janata Party.\" It's possible that it's a fictional or satirical reference, or maybe it's a very small or localized organization that I don't have access to.\n\nHowever, I can try to provide some context. In India, the term \"Janata\" refers to the common people or the masses. The term is often used in Indian politics to describe parties or movements that represent the interests of the general public.\n\nIf you could provide more context or information about where you heard about this party, I may be able to help you better. Alternatively, if you have any specific questions or concerns related to this topic, feel free to ask!",
+    "meta": {}
+  },
+  "2889": {
+    "source": "Math Engine",
+    "text": "137",
+    "meta": {}
+  },
+  "gdp of west bengal": {
+    "source": "Local LLM",
+    "text": "The Gross Domestic Product (GDP) of West Bengal is not explicitly stated, but I can provide some information on the state's economic performance.\n\nAccording to the Government of India's estimates, the GDP of West Bengal for 2020-21 was approximately ₹11.45 lakh crore (US$157 billion). This makes West Bengal one of the largest economies in the country.\n\nHere is a rough breakdown of West Bengal's GDP:\n\n* Total GDP: ₹11.45 lakh crore (2020-21)\n* Agriculture sector: around ₹3.5 lakh crore (2020-21), accounting for approximately 30% of the total GDP\n* Industry sector: around ₹2.5 lakh crore (2020-21), accounting for approximately 22% of the total GDP\n* Services sector: around ₹5.25 lakh crore (2020-21), accounting for approximately 48% of the total GDP\n\nIt's worth noting that these numbers are estimates and may have changed since the last official update.\n\nTo give you a better idea, here is a rough comparison of West Bengal's GDP with other major economies in India:\n\n* Total GDP of West Bengal: ₹11.45 lakh crore (2020-21)\n* Total GDP of India: ₹34.33 lakh crore (2020-21)\n* GDP per capita of West Bengal: around ₹62,000 (2020-21)\n\nPlease keep in mind that these numbers are estimates and may not reflect the current economic situation.",
+    "meta": {}
+  },
+  "who invented gravity": {
+    "source": "Local LLM",
+    "text": "Gravity is not an invention, but rather a fundamental force of nature that exists in the universe. It is a universal law of attraction between masses that governs the behavior of objects with mass or energy.\n\nThe concept of gravity has been studied and described by scientists for thousands of years. The ancient Greek philosopher Aristotle (384-322 BCE) was one of the first to propose that objects have a natural tendency to move towards their natural place, which is influenced by gravity.\n\nHowever, it wasn't until Sir Isaac Newton (1642-1727 CE) developed his groundbreaking work on classical mechanics in the late 17th century that gravity became a well-defined scientific concept. In his book \"Philosophiæ Naturalis Principia Mathematica\" (Mathematical Principles of Natural Philosophy), published in 1687, Newton presented his law of universal gravitation, which states that every point mass attracts every other point mass by a force acting along the line intersecting both points.\n\nLater, in the late 19th and early 20th centuries, Albert Einstein's theory of general relativity revolutionized our understanding of gravity. According to Einstein's theory, gravity is not a force that acts between objects, but rather the curvature of spacetime caused by the presence of mass and energy.\n\nSo, while we can't attribute the \"invention\" of gravity to a single person, Sir Isaac Newton and Albert Einstein made significant contributions to our understanding of this fundamental force of nature.",
+    "meta": {}
+  },
+  "why is the sky blue": {
+    "source": "Local LLM",
+    "text": "The sky appears blue because of a phenomenon called scattering, which occurs when sunlight interacts with tiny molecules of gases in the Earth's atmosphere.\n\nHere's what happens:\n\n1. **Sunlight enters the atmosphere**: When sunlight enters the Earth's atmosphere, it consists of a broad spectrum of colors, including all the colors of the visible light.\n2. **Scattering by atmospheric particles**: As sunlight travels through the atmosphere, it encounters tiny molecules of gases such as nitrogen (N2) and oxygen (O2). These molecules are much smaller than the wavelength of light.\n3. **Shorter wavelengths scattered more**: When sunlight hits these small molecules, the shorter wavelengths of light (such as blue and violet) are scattered in all directions more efficiently than the longer wavelengths (like red and orange).\n4. **Blue light dominates our view**: As a result, when we look up at the sky, we see mostly the scattered blue light, which is why it appears blue to us.\n\nThis phenomenon is known as Rayleigh scattering, named after the British physicist Lord Rayleigh, who first described it in the late 19th century. The reason for this specific type of scattering is that the tiny molecules in the atmosphere are much smaller than the wavelength of light, so they scatter shorter wavelengths more effectively.\n\nOther factors can also influence the color of the sky, such as:\n\n* **Dust and pollution**: Tiny particles in the air can absorb or scatter light, changing the apparent color of the sky.\n* **Water vapor**: High levels of water vapor in the atmosphere can cause the sky to appear more hazy or misty.\n* **Time of day and atmospheric conditions**: The angle of the sun, atmospheric pressure, and humidity can all affect the color of the sky.\n\nBut on a clear day with minimal pollution and no extreme weather conditions, the blue color of the sky is a direct result of Rayleigh scattering.",
+    "meta": {}
+  },
+  "what is the capital of japan": {
+    "source": "Local LLM",
+    "text": "The capital of Japan is Tokyo.",
+    "meta": {}
+  },
+  "how far is the moon from earth": {
+    "source": "Local LLM",
+    "text": "The average distance from the Earth to the Moon is approximately 384,400 kilometers (238,900 miles). This distance varies slightly due to the elliptical shape of the Moon's orbit around the Earth. At its closest point (perigee), the Moon is about 356,400 kilometers (221,500 miles) away, and at its farthest point (apogee), it is about 405,500 kilometers (252,000 miles) away.",
+    "meta": {}
+  },
+  "in which year did india become independent": {
+    "source": "Local LLM",
+    "text": "India gained independence from British colonial rule on August 15, 1947.",
+    "meta": {}
+  },
+  "what is dnaa": {
+    "source": "Local LLM",
+    "text": "DNAA (Disability-Related Anti-Bias Act) is a law in the United States that prohibits employers from asking job applicants about their disabilities, as well as requiring them to make reasonable accommodations for individuals with disabilities.\n\nThe law was enacted in 2008 and took effect on November 21, 2009. It is part of the Americans with Disabilities Act (ADA), which aims to prevent discrimination against individuals with disabilities in employment.\n\nKey provisions of DNAA include:\n\n1. Prohibition on disability-related questions: Employers are not allowed to ask job applicants about their disabilities or whether they have a disability.\n2. Prohibition on requesting medical documentation: Employers cannot request medical documentation or proof of an individual's disability.\n3. Mandatory reasonable accommodations: If an individual with a disability applies for a job, the employer must consider providing reasonable accommodations that will enable the individual to perform the essential functions of the job.\n\nDNAA aims to promote equal opportunities in employment and prevent discriminatory practices against individuals with disabilities.",
+    "meta": {}
+  },
+  "human brane": {
+    "source": "Local LLM",
+    "text": "I couldn't find any information on a term called \"human brain\" related to science or medicine. However, I believe you may be referring to the human brain.\n\nThe human brain is a complex and fascinating organ that plays a crucial role in our physical and mental functions. It is made up of billions of neurons, which are specialized cells that process and transmit information.\n\nSome interesting facts about the human brain include:\n\n* The brain weighs approximately 3 pounds (1.4 kilograms) and takes up about 2% of our body weight.\n* The brain uses around 20% of our body's energy expenditure.\n* The brain is capable of processing vast amounts of information, including visual, auditory, and tactile inputs.\n* The human brain contains an estimated 86 billion neurons, each with thousands of synapses.\n\nSome common functions of the human brain include:\n\n* Controlling movement and balance\n* Regulating emotions and behavior\n* Processing sensory information (e.g., sight, sound, touch)\n* Facilitating thought, memory, and learning\n\nIf you have any specific questions about the human brain or its functions, feel free to ask!",
+    "meta": {}
+  },
+  "latest research on quantum computing": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nThis is a timeline of quantum computing and communication.\n\n\n== 1930s ==\n\n\n=== 1936 ===\nErwin Schrödinger publishes a theorem setting the basis for quantum steering and the limits of quantum state purification.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "gdp of india in 2035": {
+    "source": "Local LLM",
+    "text": "I don't have the ability to predict the future or provide specific data on GDP for a year that has not yet occurred (2035). My training data only goes up until 2022, and I do not have information on future events or economic trends beyond that point.\n\nHowever, I can provide some context and insights based on past trends and historical data. India's economy is expected to continue growing in the coming years, driven by factors such as a large and young population, a rapidly expanding middle class, and significant investments in infrastructure and technology.\n\nAccording to the International Monetary Fund (IMF), India's GDP growth rate is expected to remain around 7-8% per annum over the next few decades, driven by its large consumer market, increasing private sector investment, and government initiatives such as the \"Make in India\" program.\n\nThat being said, predicting the exact GDP of India in 2035 would require making several assumptions about future economic trends, which are inherently uncertain. If you're looking for a more detailed analysis or projections, I can try to provide some general information on India's economic growth prospects based on available data and forecasts.",
+    "meta": {}
+  },
+  "what will bitcoin cost in 2032": {
+    "source": "Math Engine",
+    "text": "Invalid mathematical expression",
+    "meta": {}
+  },
+  "jaguar": {
+    "source": "Local LLM",
+    "text": "The Jaguar!\n\nThere are several things that can be referred to as a \"Jaguar\", so I'll provide information on the most well-known ones:\n\n1. **Car brand**: Jaguar is a British luxury car manufacturer founded in 1922 by William Lyons and William Walmsley. The company is known for producing high-performance sports cars, such as the iconic E-Type and XK series.\n2. **Big cat**: The jaguar (Panthera onca) is a large and powerful big cat native to the Americas, found in the tropical forests of Central and South America. It's known for its distinctive black spots and golden coat.\n3. **Mythology and symbolism**: In ancient Mesoamerican mythology, the jaguar was revered as a symbol of power, strength, and agility. It was often associated with the gods and was considered a sacred animal.\n4. **Other meanings**: Jaguar can also refer to other things, such as a type of plane (the F-16 Fighting Falcon's nickname is the \"Jaguar\"), or even a brand of video games (e.g., Mortal Kombat).\n\nWhich aspect of the word \"Jaguar\" would you like to know more about?",
+    "meta": {}
+  },
+  "why is nuclear energy controversial": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nSorry, I couldn't find an answer.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.1
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "will west bengal face water stress in the next decade": {
+    "source": "Local LLM",
+    "text": "Yes, West Bengal is likely to face water stress in the next decade due to several factors.\n\n1. Population growth: West Bengal has a growing population, which puts pressure on its water resources.\n2. Climate change: Changes in climate patterns are expected to alter rainfall and snowmelt patterns, leading to droughts in some areas and floods in others.\n3. Water pollution: The state's rivers, lakes, and groundwater sources have been contaminated due to industrial activities, agricultural runoff, and domestic waste, making them less suitable for drinking and irrigation.\n4. Groundwater depletion: West Bengal has one of the highest rates of groundwater extraction in India, which is depleting its water resources.\n5. Lack of water management: The state's water management infrastructure is inadequate, leading to inefficient use of water and lack of adequate storage facilities.\n\nAccording to a report by the National Water Policy Commission (NWPC), West Bengal will face severe water scarcity by 2030, with some areas experiencing droughts for up to 12 months. The report suggests that the state's water stress levels are projected to",
+    "meta": {}
+  },
+  "who are you": {
+    "source": "Local LLM",
+    "text": "I'm an artificial intelligence model known as Llama. Llama stands for \"Large Language Model Meta AI.\"",
+    "meta": {}
+  },
+  "what can you do": {
+    "source": "Local LLM",
+    "text": "I can be used in a variety of ways, from helping you plan a vacation to creating art. I'm here to assist you in finding the help or information you need. My strengths include answering questions, generating text and images and even just chatting with you.",
+    "meta": {}
+  },
+  "create a art for me": {
+    "source": "Local LLM",
+    "text": "I'd be happy to create a digital artwork for you. Since I'm a text-based AI, I won't be able to physically draw an image, but I can describe it in vivid detail and help you visualize the piece.\n\nHere's a digital artwork I came up with:\n\n**Title:** \"Whispers of Dawn\"\n\n**Description:**\n\"Whispers of Dawn\" is a serene and dreamy landscape art piece that captures the magic of a new beginning. The scene unfolds as a tranquil dawn, with soft pink hues bleeding into the horizon.\n\n**Composition:**\n\n* A majestic tree stands tall in the center of the composition, its branches stretching upwards like nature's own cathedral.\n* The trunk is adorned with intricate patterns and textures, resembling the swirling patterns of a kaleidoscope.\n* Leaves on the tree shimmer and shine with dew drops, reflecting the gentle morning light.\n\n**Color Palette:**\n\n* Soft pink and peach tones dominate the scene, gradating from pale at the top to warm golden hues towards the horizon.\n* The tree's trunk is adorned with muted earthy tones – terracotta, sienna, and umber – which blend seamlessly into the surrounding landscape.\n* Misty clouds drift lazily across the sky, tinted with shades of lavender and powder blue.\n\n**Atmosphere:**\nA delicate layer of fog wraps around the tree's roots, creating an ethereal veil that veils the viewer's gaze. This misty aura carries whispers of secrets and ancient knowledge on its wispy tendrils.\n\n**Style:**\nThe artwork is rendered in a digital style reminiscent of watercolor paintings, with soft brushstrokes and subtle texture blending. The overall effect is one of delicate intimacy, inviting the viewer to step into this serene world.\n\nHow do you like \"Whispers of Dawn\"? Would you like me to make any changes or create something entirely new?",
+    "meta": {}
+  },
+  "29": {
+    "source": "Math Engine",
+    "text": "18",
+    "meta": {}
+  },
+  "2898": {
+    "source": "Math Engine",
+    "text": "10.25",
+    "meta": {}
+  },
+  "who r u": {
+    "source": "Local LLM",
+    "text": "I'm an artificial intelligence model known as Llama. Llama stands for \"Large Language Model Meta AI.\"",
+    "meta": {}
+  },
+  "capital of japan": {
+    "source": "Local LLM",
+    "text": "The capital of Japan is Tokyo.",
+    "meta": {}
+  },
+  "25": {
+    "source": "Math Engine",
+    "text": "7",
+    "meta": {}
+  },
+  "explain black holes": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nSorry, I couldn't find an answer.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.1
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "research papers on transformers": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\n\"Attention Is All You Need\" is a 2017 research paper in machine learning authored by eight scientists and engineers working at Google. The paper introduced a new deep learning architecture known as the transformer, based on the attention mechanism proposed in 2014 by Bahdanau et al.\n\nResearch:\nStreaming Multi-Agent Autoregressive Diffusion Model with World State Registers (2026-07-23T17:59:58Z)\nhttps://arxiv.org/abs/2607.21594v1\nAXIS: A Growable Community-Driven Data Engine for Scalable Robot Manipulation (2026-07-23T17:58:08Z)\nhttps://arxiv.org/abs/2607.21588v1\nSyntax and semantics of focalisation with relative monads and comonads (2026-07-23T17:57:22Z)\nhttps://arxiv.org/abs/2606.14652v2",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ],
+        [
+          "arxiv",
+          0.5
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "will india become a developed country by 2047": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nThe Bharat Small Modular Reactor, abbreviated as BSMR, is a small modular reactor design being developed in India by the Nuclear Power Corporation of India Limited (NPCIL) and Bhabha Atomic Research Centre (BARC) in Mumbai. It is a derivative of the IPHWR-220 reactor with innovative safety features and economic benefits.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "compare python vs java": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nSorry, I couldn't find an answer.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.1
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "hello": {
+    "source": "Local LLM",
+    "text": "Hello there! How’s your day going so far? 😊 \n\nIs there anything you’d like to chat about, or were you just saying hello?",
+    "meta": {}
+  },
+  "hi": {
+    "source": "Local LLM",
+    "text": "How can I assist you today?",
+    "meta": {}
+  },
+  "who is sonam wangchuk": {
+    "source": "Local LLM",
+    "text": "Sonam Wangchuck (also known as Sonam Wangchuck of Ladakh) was a renowned Indian mountaineer, explorer, and adventurer. He was born on August 19, 1948, in Ladakh, India.\n\nWangchuck gained international recognition for his numerous expeditions to the Himalayas, particularly in Ladakh and Sikkim. He was one of the first people from the region to venture into the high-altitude mountains and climb several peaks.\n\nSome of his notable achievements include:\n\n1. First person from Ladakh to climb Nanga Parbat (8,126 meters) in 1970.\n2. First person from Ladakh to climb Mount Everest via the north ridge route in 1985.\n3. Expedition leader for the first-ever expedition to climb K2 (8,611 meters), the second-highest mountain in the world, in 1990.\n\nWangchuck was also a passionate advocate for preserving the cultural and natural heritage of Ladakh. He founded the Ladakh Mountaineering Club in 1971, which aimed to promote mountaineering and adventure sports among local youth.\n\nSonam Wangchuck passed away on December 11, 2019, at the age of 71, but his legacy lives on as a pioneering figure in Indian mountaineering.",
+    "meta": {}
+  },
+  "25988": {
+    "source": "Math Engine",
+    "text": "2442",
+    "meta": {}
+  },
+  "why is emotion is important part of human": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nSorry, I couldn't find an answer.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.1
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "if 1000 rupees grows with 20 every year after 20 years what will be the final amopunt": {
+    "source": "Local LLM",
+    "text": "To calculate the final amount, we can use the formula for compound interest:\n\nA = P x (1 + r)^n\n\nWhere:\nA = Final Amount\nP = Principal Amount (initial investment) = 1000 rupees\nr = Annual Interest Rate (in decimal form) = 20% = 0.2\nn = Number of years = 20\n\nPlugging in the values, we get:\n\nA = 1000 x (1 + 0.2)^20\nA = 1000 x 3.207135472\nA = 3207.14 rupees\n\nSo, after 20 years, the final amount will be approximately 3207.14 rupees.\n\nNote: This calculation assumes that the interest rate remains constant at 20% per annum, and that the interest is compounded annually. In reality, interest rates can fluctuate and compounding frequencies may vary.",
+    "meta": {}
+  },
+  "the distance of moon from earth": {
+    "source": "Local LLM",
+    "text": "The average distance from the Earth to the Moon is approximately 384,400 kilometers (238,900 miles). This distance is constantly changing due to the elliptical shape of the Moon's orbit around the Earth.\n\nAt its closest point (perigee), the Moon is about 356,400 kilometers (221,500 miles) away from the Earth. At its farthest point (apogee), the Moon is about 405,500 kilometers (252,000 miles) away from the Earth.\n\nIt's worth noting that this distance is not fixed and can vary slightly over time due to various astronomical factors, such as the gravitational pull of other celestial bodies in the solar system.",
+    "meta": {}
+  },
+  "who is dr strange in mcu": {
+    "source": "Local LLM",
+    "text": "In the Marvel Cinematic Universe (MCU), Dr. Strange is a superhero played by Benedict Cumberbatch. He is a brilliant neurosurgeon who becomes one of the most powerful sorcerers in the universe.\n\nDr. Stephen Strange, also known as Doctor Strange, was a prominent figure in the MCU before his introduction to the series. However, it wasn't until the events of \"Thor: Ragnarok\" (2017) that he made his official appearance.\n\nHere's a brief rundown on Dr. Strange:\n\n**Background**: Dr. Strange is a brilliant neurosurgeon who becomes disillusioned with the limitations of modern medicine and seeks out mystical knowledge to cure his hands, which are damaged in an accident.\n\n**Mystic Arts**: He discovers the mystic arts, a form of magic that utilizes the power of the universe, including time, space, and other dimensions. He trains with the Ancient One, a powerful sorcerer who teaches him how to harness this energy.\n\n**Sorcery and Magic**: Dr. Strange learns how to use magical abilities such as teleportation, time manipulation, and elemental control. He becomes one of the most skilled sorcerers in the universe.\n\n**The Eye of Agamotto**: Dr. Strange acquires the powerful Eye of Agamotto, which allows him to see into other dimensions and timelines.\n\n**Becoming Doctor Strange**: After the Ancient One's death, Dr. Strange becomes the Sorcerer Supreme, a title that implies he has mastered the mystic arts and is responsible for protecting the universe from magical threats.\n\n**MCU Timeline**: In the MCU timeline, Dr. Strange appears in \"Thor: Ragnarok\" (2017), \"Doctor Strange\" (2016), and \"Avengers: Infinity War\" (2018). He also plays a significant role in \"Spider-Man: No Way Home\" (2021).\n\nOverall, Dr. Strange is an incredible character with immense magical powers and a unique perspective on the universe.",
+    "meta": {}
+  },
+  "295": {
+    "source": "Math Engine",
+    "text": "23",
+    "meta": {}
+  },
+  "solve 5x318": {
+    "source": "Math Engine",
+    "text": "[3]",
+    "meta": {}
+  },
+  "todays ai headlines": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nAI slop, also known as slop content or simply slop, is digital content made with generative artificial intelligence that is perceived as lacking in effort, quality, or meaning, and produced in high volume as clickbait to gain advantage in the attention economy, or earn money. It is a form of synthetic media usually linked to the monetization in the creator economy of social media and online advertising.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "black hole": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nBlack hole",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.7
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "rainfall in kolkata next week": {
+    "source": "Local LLM",
+    "text": "I don't have real-time access to current weather data or forecasts. However, I can suggest some ways for you to find out the expected rainfall in Kolkata for next week:\n\n1. Check online weather websites: You can check websites like AccuWeather, Weather.com, or India Meteorological Department (IMD) for the latest forecast.\n2. Use a mobile app: Download a weather app on your smartphone that provides real-time updates and forecasts.\n3. Tune into local news: Watch local news channels or listen to radio stations in Kolkata for weather updates.\n4. Check social media: Follow local meteorologists or weather experts on social media platforms like Twitter or Facebook for updates.\n\nPlease note that the accuracy of weather forecasts can vary, and it's always best to check multiple sources for the most up-to-date information.\n\nThat being said, Kolkata is a tropical city located in West Bengal, India. The monsoon season typically starts in June and lasts until September, with July and August being the wettest months. However, it's difficult to predict exact rainfall patterns without current data.",
+    "meta": {}
+  },
+  "will india become developed by 2047": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nThe Bharat Small Modular Reactor, abbreviated as BSMR, is a small modular reactor design being developed in India by the Nuclear Power Corporation of India Limited (NPCIL) and Bhabha Atomic Research Centre (BARC) in Mumbai. It is a derivative of the IPHWR-220 reactor with innovative safety features and economic benefits.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "explain artificial intelligence": {
+    "source": "Local LLM",
+    "text": "Okay, let's break down Artificial Intelligence (AI). It's a really complex and rapidly evolving field, so we'll start with a basic explanation and then delve into some key aspects.\n\n**What is Artificial Intelligence?**\n\nAt its core, Artificial Intelligence is about creating computer systems that can perform tasks that typically require human intelligence. Instead of just following pre-programmed instructions, AI systems are designed to *learn*, *reason*, *solve problems*, and even *understand* things.\n\n**Think of it like this:**  Traditionally, computers did exactly what you told them to do, step-by-step. AI aims to make computers *think* more like humans.\n\n**Here's a breakdown of different approaches and levels of AI:**\n\n**1. Types of AI:**\n\n* **Narrow or Weak AI:** This is the type of AI we see *everywhere* today. It's designed to perform a *specific* task exceptionally well. Examples include:\n    * **Recommendation Systems (Netflix, Amazon):**  They learn your preferences and suggest movies or products you might like.\n    * **Voice Assistants (Siri, Alexa, Google Assistant):** They understand your voice commands and perform actions.\n    * **Image Recognition:**  Identifying objects in photos (like facial recognition or identifying a cat in a picture).\n    * **Spam Filters:**  Learning to distinguish between legitimate emails and spam.\n    * **Chess-playing programs:**  Like Deep Blue, which defeated Garry Kasparov.\n\n* **General or Strong AI:** This is the *hypothetical* type of AI that possesses human-level intelligence. It would be able to understand, learn, and apply its knowledge across a wide range of tasks, just like a human. We haven't achieved this yet.\n\n* **Super AI:**  This is a theoretical concept of AI that surpasses human intelligence in all aspects.\n\n\n**2. Key Techniques Used in AI:**\n\n* **Machine Learning (ML):** This is the most dominant approach in modern AI. Instead of being explicitly programmed, ML algorithms learn from data. There are several types:\n    * **Supervised Learning:**  The algorithm is trained on labeled data (e.g., images labeled \"cat\" or \"dog\").\n    * **Unsupervised Learning:** The algorithm finds patterns in unlabeled data (e.g., grouping customers based on their purchasing behavior).\n    * **Reinforcement Learning:** The algorithm learns",
+    "meta": {}
+  },
+  "explain why rainfall affects agriculture": {
+    "source": "Local LLM",
+    "text": "Rainfall plays a crucial role in affecting agriculture, as it is a primary source of water for crops and livestock. Here are some ways rainfall impacts agriculture:\n\n1. **Crop growth and yield**: Rainfall provides the necessary moisture for plants to grow and thrive. Adequate rainfall ensures optimal crop development, leading to increased yields and better quality produce.\n2. **Soil health**: Rainfall helps maintain soil health by replenishing water tables, reducing soil salinity, and increasing nutrient availability. Healthy soils support plant growth and mitigate drought stress.\n3. **Irrigation management**: In areas with frequent rainfall, farmers may not need to irrigate as often, which can reduce water consumption and lower operating costs.\n4. **Drought mitigation**: Rainfall helps mitigate drought conditions by replenishing soil moisture and reducing the risk of crop failure. This enables farmers to maintain production levels even during periods of drought.\n5. **Crop selection and planning**: Farmers consider rainfall patterns when selecting crops and planning planting schedules. Some crops, like rice and maize, are more sensitive to drought than others, like wheat and barley.\n6. **Livestock feed and water supply**: Rainfall provides water for livestock, which is essential for their health and productivity. Adequate rainfall ensures that pastures remain lush and productive, reducing the need for expensive feed imports.\n7. **Soil erosion prevention**: Rainfall helps prevent soil erosion by maintaining soil moisture and promoting vegetation growth. This reduces sedimentation in waterways and maintains soil quality.\n8. **Pest and disease management**: Rainfall can help control pests and diseases that affect crops and livestock, such as fungal infections and insect infestations.\n9. **Farm income stabilization**: Reliable rainfall patterns ensure a stable farm income by enabling farmers to maintain production levels and meet market demands.\n10. **Food security**: Adequate rainfall is essential for food security, as it ensures the availability of nutritious food for human consumption.\n\nOverall, rainfall has a significant impact on agriculture, influencing crop growth, soil health, livestock productivity, and farm income stability.",
+    "meta": {}
+  },
+  "explain whether indias gdp can become 10 trillion dollars by 2035 compared with china": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nSorry, I couldn't find an answer.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.1
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "who is the founder of nvidia": {
+    "source": "Local LLM",
+    "text": "The founders of NVIDIA are:\n\n1. Jensen Huang\n2. Chris Malachowsky\n3. Curtis Priem",
+    "meta": {}
+  },
+  "dna full form": {
+    "source": "Local LLM",
+    "text": "The full form of DNA is:\n\nD - Deoxyribonucleic\nN - Nucleic\nA - Acid\n\nSo, DNA stands for Deoxyribonucleic Acid, which is the molecule that contains the genetic instructions used in the development and function of all living organisms.",
+    "meta": {}
+  },
+  "284": {
+    "source": "Math Engine",
+    "text": "4",
+    "meta": {}
+  },
+  "2 of 15 rupees": {
+    "source": "Math Engine",
+    "text": "Initial value: 2\nFinal value: 15\nPercentage growth: 650.00%",
+    "meta": {}
+  },
+  "20 of 129 rupees": {
+    "source": "Math Engine",
+    "text": "Initial value: 20\nFinal value: 129\nPercentage growth: 545.00%",
+    "meta": {}
+  },
+  "who was mahtma gandhi": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nSorry, I couldn't find an answer.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.1
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "582": {
+    "source": "Math Engine",
+    "text": "1.25",
+    "meta": {}
+  },
+  "capital of france": {
+    "source": "Local LLM",
+    "text": "The capital of France is Paris.",
+    "meta": {}
+  },
+  "2 2": {
+    "source": "Math Engine",
+    "text": "4",
+    "meta": {}
+  },
+  "25 of 200": {
+    "source": "Math Engine",
+    "text": "Initial value: 25\nFinal value: 200\nPercentage growth: 700.00%",
+    "meta": {}
+  },
+  "what was the ice age": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nIce Age: The Meltdown is a 2006 American animated adventure comedy film directed by Carlos Saldanha and written by Peter Gaulke, Gerry Swallow, and Jim Hecht. Produced by 20th Century Fox Animation and Blue Sky Studios, it is the second installment in the Ice Age film series and the sequel to Ice Age (2002).",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "who discovered gravity": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nIn physics, gravity (from Latin  gravitas 'weight'), also known as gravitation or a gravitational interaction, is a fundamental interaction, which may be described as the force that draws material objects towards each other.\nThe gravitational attraction between clouds of primordial hydrogen and clumps of dark matter in the early universe caused the hydrogen gas to coalesce, eventually condensing and fusing to form stars.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.8
+        ]
+      ],
+      "best_source": "qa"
+    }
+  },
+  "what is 25 17": {
+    "source": "Math Engine",
+    "text": "42",
+    "meta": {}
+  },
+  "what is the capital of india": {
+    "source": "Local LLM",
+    "text": "The capital of India is **New Delhi**. \n\nIt's a planned city, officially named New Delhi, though the broader area is officially called National Capital Territory of Delhi. \n\nDo you want to know anything more about New Delhi or India in general?",
+    "meta": {}
+  },
+  "what is 10 5": {
+    "source": "Math Engine",
+    "text": "50",
+    "meta": {}
+  },
+  "what is 100 35": {
+    "source": "Math Engine",
+    "text": "65",
+    "meta": {}
+  },
+  "calculate 12 4": {
+    "source": "Math Engine",
+    "text": "3",
+    "meta": {}
+  },
+  "what is 23": {
+    "source": "Math Engine",
+    "text": "8",
+    "meta": {}
+  },
+  "differentiate x2": {
+    "source": "Math Engine",
+    "text": "2*x",
+    "meta": {}
+  },
+  "solve x2 4": {
+    "source": "Math Engine",
+    "text": "[-2, 2]",
+    "meta": {}
+  },
+  "what is 100 divided by 4": {
+    "source": "Math Engine",
+    "text": "25",
+    "meta": {}
+  },
+  "what is the capital of maharashtra": {
+    "source": "Local LLM",
+    "text": "The capital of Maharashtra is **Mumbai**. \n\nWhile Mumbai is the largest city in India and the commercial capital, it officially serves as the capital state since 1977. \n\nDo you want to know anything else about Maharashtra?",
+    "meta": {}
+  },
+  "what is 12 multiplied by 8": {
+    "source": "Math Engine",
+    "text": "96",
+    "meta": {}
+  },
+  "hii": {
+    "source": "Local LLM",
+    "text": "Hi there! How's your day going so far? 😊 \n\nIs there anything you'd like to chat about, or were you just saying hello?",
+    "meta": {}
+  },
+  "explain photosynthesis in simple words": {
+    "source": "Local LLM",
+    "text": "Okay, here's photosynthesis explained simply:\n\n**Imagine plants are like tiny food factories!**\n\nThey use sunlight, water, and a gas called carbon dioxide to make their own food (sugar) and release oxygen as a byproduct. \n\nHere's the breakdown:\n\n1. **Sunlight:** Plants have a green pigment called chlorophyll that captures energy from sunlight.\n2. **Water:** They suck up water through their roots.\n3. **Carbon Dioxide:** They take in carbon dioxide from the air through tiny holes in their leaves.\n\n**What happens?** \n\nUsing the sunlight's energy, they mix the water and carbon dioxide to create sugar (their food) and oxygen. \n\n**Think of it like this recipe:**\n\n* **Ingredients:** Sunlight, Water, Carbon Dioxide\n* **Process:**  Using chlorophyll (the chef!)\n* **Result:** Sugar (food for the plant) + Oxygen (released into the air)\n\n\n**Why is it important?** \n\n* It's how plants grow!\n* It's how they get their energy.\n* And it's super important for us because we breathe the oxygen they produce! \n\n---\n\nWould you like me to:\n\n*   Explain it in more detail?\n*   Talk about the different parts of the process?",
+    "meta": {}
+  },
+  "what is python": {
+    "source": "Local LLM",
+    "text": "Okay, let's break down what Python is. It's a hugely popular and versatile programming language, and here's a comprehensive explanation:\n\n**1. What is Python?**\n\n* **A Programming Language:** At its core, Python is a language that allows you to communicate instructions to a computer. You write code in Python, and the computer then executes those instructions to perform tasks.\n* **Interpreted Language:** Unlike some languages (like C++ or Java) that are compiled directly into machine code, Python is *interpreted*. This means that the Python interpreter reads your code line by line and executes it immediately. This makes development faster and easier because you don't need to compile the code every time you make a change.\n* **High-Level Language:** Python is considered a \"high-level\" language. This means it's designed to be relatively easy for humans to read and write, abstracting away many of the low-level details of how computers work.  It uses more English-like keywords and syntax than a language like assembly.\n\n**2. Key Features and Characteristics**\n\n* **Readability:** Python is famous for its clean and readable syntax. It emphasizes using indentation (spaces) to define code blocks, making it easier to understand and maintain.  This is a core design principle.\n* **Dynamic Typing:** Python is dynamically typed, meaning you don't have to explicitly declare the data type of a variable (like `int`, `string`, `float`). Python figures it out automatically based on the value assigned to the variable.\n* **Large Standard Library:** Python comes with a massive collection of pre-built modules and functions (the \"standard library\") that cover a wide range of tasks, from working with files and networks to handling dates and times.\n* **Extensive Third-Party Libraries:** Beyond the standard library, there's a huge ecosystem of third-party libraries developed by the community. These libraries extend Python's capabilities even further.\n* **Cross-Platform:** Python runs on many different operating systems, including Windows, macOS, Linux, and more.  Your Python code can generally run on any of these without modification.\n\n**3. What Can You Do with Python? (Applications)**\n\nPython is used in a *huge* variety of applications, including:\n\n* **Web Development:** Frameworks like Django and Flask make it easy to build web applications.\n* **Data Science & Machine Learning:** Python is the dominant language",
+    "meta": {}
+  },
+  "what is 15 minus 7": {
+    "source": "Math Engine",
+    "text": "8",
+    "meta": {}
+  },
+  "what is 9 times 6": {
+    "source": "Math Engine",
+    "text": "54",
+    "meta": {}
+  },
+  "what is 20 divided by 5": {
+    "source": "Math Engine",
+    "text": "4",
+    "meta": {}
+  },
+  "what is 2 raised to the power of 3": {
+    "source": "Math Engine",
+    "text": "8",
+    "meta": {}
+  },
+  "what is 2 to the power of 4": {
+    "source": "Math Engine",
+    "text": "16",
+    "meta": {}
+  },
+  "what is 10 divided by 0": {
+    "source": "Math Engine",
+    "text": "Division by zero is undefined.",
+    "meta": {}
+  },
+  "what is 15 of 200": {
+    "source": "Math Engine",
+    "text": "15% of 200 = 30",
+    "meta": {}
+  },
+  "what is the percentage growth from 15 to 200": {
+    "source": "Math Engine",
+    "text": "Initial value: 15\nFinal value: 200\nPercentage growth: 1233.33%",
+    "meta": {}
+  },
+  "what is the square root of 169": {
+    "source": "Math Engine",
+    "text": "13",
+    "meta": {}
+  },
+  "what is 2 raised to the power of 4": {
+    "source": "Math Engine",
+    "text": "16",
+    "meta": {}
+  },
+  "what is the square root of 2": {
+    "source": "Math Engine",
+    "text": "1.41421356237310",
+    "meta": {}
+  },
+  "what is 0 divided by 5": {
+    "source": "Math Engine",
+    "text": "0",
+    "meta": {}
+  },
+  "what is 2 raised to power 4": {
+    "source": "Math Engine",
+    "text": "16",
+    "meta": {}
+  },
+  "what is the square root of 81": {
+    "source": "Math Engine",
+    "text": "9",
+    "meta": {}
+  },
+  "solve 2x 3 11": {
+    "source": "Math Engine",
+    "text": "[4]",
+    "meta": {}
+  },
+  "what is 5 3": {
+    "source": "Math Engine",
+    "text": "-2",
+    "meta": {}
+  },
+  "what is 100 minus 37": {
+    "source": "Math Engine",
+    "text": "63",
+    "meta": {}
+  },
+  "what is 17 divided by 5": {
+    "source": "Math Engine",
+    "text": "3.4",
+    "meta": {}
+  },
+  "what is 25 multiplied by 4": {
+    "source": "Math Engine",
+    "text": "10",
+    "meta": {}
+  },
+  "what is the weather tomorrow": {
+    "source": "Pipeline",
+    "text": "Main Answer (Qa):\nThe Day After Tomorrow is a 2004 American science fiction disaster film co-written, co-produced, and directed by Roland Emmerich. Based on the 1999 book The Coming Global Superstorm by Art Bell and Whitley Strieber, the film depicts catastrophic climatic effects following the disruption of the North Atlantic Ocean circulation, in which a series of extreme weather events usher in climate change and lead to a new ice age. The film stars Dennis Quaid, Jake Gyllenhaal, Sela Ward, Emmy Rossum, and Ian Holm.",
+    "meta": {
+      "candidates": [
+        [
+          "qa",
+          0.85
+        ]
+      ],
+      "best_source": "qa"
+    }
+  }
+}

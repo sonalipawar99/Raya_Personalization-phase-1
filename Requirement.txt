@@ -1,0 +1,705 @@
+# RAYA – PERSONAL AI ASSISTANT
+# COMPLETE SOFTWARE REQUIREMENTS SPECIFICATION (SRS)
+
+**Project Name:** RAYA – Personal AI Assistant  
+**Project Version:** Phase 1  
+**Project Status:** Completed – Final Verification  
+**Programming Language:** Python 3.11  
+**Development Environment:** Visual Studio Code  
+**Platform:** Windows  
+**Document Type:** Software Requirements Specification
+
+---
+
+# 1. INTRODUCTION
+
+## 1.1 Project Overview
+
+RAYA is an intelligent, Python-based Personal AI Assistant developed to provide users with a unified platform for everyday assistance, information retrieval, intelligent question answering, calculations, research support, and personalized interactions.
+
+The primary purpose of RAYA is to simplify user interaction with technology by combining multiple functionalities into a single assistant.
+
+Instead of using separate applications for weather updates, news, mathematical calculations, research papers, general knowledge, and document processing, users can interact with RAYA through a single command-line interface.
+
+RAYA integrates local AI processing, online information sources, external APIs, database management, and intelligent query routing to provide appropriate responses based on the user's input.
+
+## 1.2 Project Vision
+
+The vision of RAYA is to create a reliable, intelligent, personalized, and extensible AI assistant that can understand user queries, retrieve relevant information, perform tasks, and maintain meaningful interaction with users.
+
+## 1.3 Main Objectives
+
+- Develop a centralized personal AI assistant.
+- Support natural-language-based user interaction.
+- Integrate local and online AI capabilities.
+- Provide accurate mathematical calculations.
+- Retrieve real-time information from external services.
+- Support news and research information retrieval.
+- Provide general knowledge and factual answers.
+- Maintain conversation history and contextual information.
+- Support image and PDF processing.
+- Implement efficient caching and database management.
+- Ensure reliability, security, and maintainability.
+
+---
+
+# 2. SYSTEM OVERVIEW
+
+## 2.1 System Description
+
+RAYA operates as a modular Python application.
+
+The user enters a question or command through the command-line interface. The application processes the input, identifies the user's intent, and routes the request to the appropriate internal module or external service.
+
+After processing, the system generates a response and displays it to the user.
+
+Where applicable, the interaction is stored in the local database for conversation history and future retrieval.
+
+## 2.2 General Working Process
+
+The system follows this workflow:
+
+1. User enters a query.
+2. RAYA receives the input.
+3. The input is processed and analyzed.
+4. The system identifies the intent of the query.
+5. The orchestrator selects the appropriate processing engine.
+6. The selected engine processes the request.
+7. The system retrieves or generates the required information.
+8. The response is formatted.
+9. The response is displayed to the user.
+10. Relevant conversation information is stored in the database.
+
+## 2.3 User Interface Requirements
+
+- Provide a simple command-line interface.
+- Display the assistant identity and startup information.
+- Accept user queries continuously.
+- Display responses in a readable format.
+- Support multiple commands in a single session.
+- Handle unknown commands gracefully.
+- Allow users to exit the application safely.
+
+---
+
+# 3. FUNCTIONAL REQUIREMENTS
+
+## 3.1 Personal Identity and Personality Module
+
+### Purpose
+To establish RAYA as a personalized AI assistant with a consistent identity and conversational behavior.
+
+### Requirements
+- RAYA must identify itself as a personal AI assistant.
+- It must respond to greetings and general conversational messages.
+- It must maintain a consistent personality.
+- It must provide polite and understandable responses.
+- It must recognize basic conversational inputs.
+- It must handle simple user interactions without unnecessary external API calls.
+
+### Expected Behaviour
+When a user greets RAYA, the assistant should provide an appropriate greeting instead of treating the input as a technical question.
+
+---
+
+## 3.2 Intelligent Query Processing and Orchestration
+
+### Purpose
+To analyze user input and determine the most appropriate engine for processing each request.
+
+### Requirements
+- Accept natural-language questions.
+- Analyze the user's query.
+- Identify the intended functionality.
+- Route queries to appropriate modules.
+- Support multiple information sources.
+- Handle unavailable engines and services.
+- Provide fallback responses when the primary processing method fails.
+
+### Expected Behaviour
+A mathematical query should be routed to the mathematical engine, a weather query to the weather module, and a general knowledge question to the appropriate knowledge retrieval engine.
+
+The orchestrator should coordinate the different modules without requiring the user to manually select an engine.
+
+---
+
+## 3.3 Mathematical Engine
+
+### Purpose
+To perform mathematical calculations accurately and efficiently.
+
+### Requirements
+- Support addition.
+- Support subtraction.
+- Support multiplication.
+- Support division.
+- Recognize mathematical expressions.
+- Process natural-language mathematical questions.
+- Return accurate numerical results.
+- Handle division-by-zero errors.
+- Handle invalid mathematical inputs.
+
+### Expected Behaviour
+Example:
+
+User: What is 25 multiplied by 16?
+
+RAYA: 400
+
+The mathematical engine should process supported calculations without unnecessarily depending on an external AI service.
+
+---
+
+## 3.4 Joke Generation Module
+
+### Purpose
+To provide entertainment through random joke responses.
+
+### Requirements
+- Recognize commands such as joke and jokes.
+- Generate or retrieve random jokes.
+- Display readable joke responses.
+- Support repeated joke requests.
+- Handle unavailable joke sources.
+
+### Expected Behaviour
+When the user enters "joke", RAYA should return an appropriate joke.
+
+---
+
+## 3.5 Date and Time Module
+
+### Purpose
+To provide current date and time information.
+
+### Requirements
+- Retrieve the system's current date.
+- Retrieve the system's current time.
+- Display date in a readable format.
+- Display time in a readable format.
+- Recognize date-related and time-related commands.
+
+### Expected Behaviour
+User: What is the date?
+
+RAYA: Displays the current date.
+
+User: What is the time?
+
+RAYA: Displays the current system time.
+
+---
+
+## 3.6 Weather Information Module
+
+### Purpose
+To provide current weather information for a user-specified city or an automatically detected approximate location.
+
+### API Integration
+OpenWeather API.
+
+### Requirements
+- Securely retrieve the API key through an environment variable.
+- Accept city names from users.
+- Support approximate location detection using IP-based location services.
+- Retrieve current weather information.
+- Convert temperature into Celsius.
+- Retrieve weather descriptions.
+- Retrieve humidity information.
+- Display results in a readable format.
+- Handle invalid city names.
+- Handle invalid or inactive API keys.
+- Handle network connection failures.
+- Handle API service errors.
+
+### Expected Behaviour
+
+Example:
+
+User: Weather
+
+RAYA: Which city?
+
+User: Sangli
+
+RAYA: Displays available weather information for Sangli.
+
+### Security Requirement
+The OpenWeather API key must never be hardcoded or exposed in publicly shared source code.
+
+---
+
+## 3.7 News Retrieval Module
+
+### Purpose
+To retrieve current news headlines and provide topic-based news information.
+
+### Requirements
+- Retrieve latest news headlines.
+- Support topic-specific news searches.
+- Integrate RSS feeds.
+- Support multiple news sources.
+- Process retrieved news entries.
+- Remove duplicate headlines where appropriate.
+- Limit the number of displayed results.
+- Handle unavailable news feeds.
+- Provide fallback mechanisms when a news source fails.
+
+### Supported Sources
+- BBC News
+- CNN
+- NDTV
+- Al Jazeera
+- Google News RSS
+
+### Expected Behaviour
+
+User: Latest AI news
+
+RAYA should retrieve and display relevant AI-related news headlines.
+
+The system should distinguish between actual news headlines and general informational summaries.
+
+---
+
+## 3.8 Research and arXiv Integration
+
+### Purpose
+To provide research-related information and retrieve academic papers.
+
+### Requirements
+- Accept research topics.
+- Search academic papers through arXiv.
+- Retrieve paper titles.
+- Retrieve available author information.
+- Retrieve abstracts and relevant details.
+- Display research results clearly.
+- Support multiple research results.
+- Handle unsuccessful searches.
+- Avoid displaying irrelevant results where possible.
+
+### Expected Behaviour
+
+User: Research climate change
+
+RAYA should search for relevant academic research papers and display the available paper information.
+
+---
+
+## 3.9 Wikipedia and General Knowledge Engine
+
+### Purpose
+To answer factual and general knowledge questions using reliable information retrieval.
+
+### Requirements
+- Accept general knowledge questions.
+- Retrieve information from Wikipedia.
+- Process retrieved information.
+- Generate concise responses.
+- Handle missing pages.
+- Handle ambiguous search queries.
+- Handle API failures.
+- Provide appropriate fallback responses.
+
+### Expected Behaviour
+
+User: Who is Albert Einstein?
+
+RAYA should retrieve relevant information and provide a meaningful answer.
+
+---
+
+## 3.10 Local AI Integration
+
+### Purpose
+To provide AI-powered responses using locally hosted language models.
+
+### Technology
+Ollama.
+
+### Requirements
+- Connect to the local Ollama service.
+- Send user queries to the configured model.
+- Retrieve generated responses.
+- Process model responses.
+- Handle connection failures.
+- Handle unavailable models.
+- Apply suitable request timeouts.
+- Provide fallback processing when local AI is unavailable.
+- Avoid crashing the application when the local model fails.
+
+### Expected Behaviour
+When the local model is available, RAYA should use it for supported AI-powered responses.
+
+When the model is unavailable, the application should continue operating through its other available processing engines.
+
+---
+## Local AI Setup – Ollama
+
+RAYA uses Ollama to run a local AI model on the user's computer.
+
+### Required Software
+- Ollama for Windows
+- Model: `gemma3:4b`
+- Default Ollama host: `http://localhost:11434`
+- API endpoint: `/api/generate`
+
+### Installation and Setup
+
+**Step 1 – Install Ollama**
+
+Download and install Ollama from:
+
+https://ollama.com/download
+
+**Step 2 – Verify Installation**
+
+Open PowerShell and run:
+
+```powershell
+ollama --version
+```
+
+**Step 3 – Download the Required Model**
+
+```powershell
+ollama pull gemma3:4b
+```
+
+**Step 4 – Verify the Downloaded Model**
+
+```powershell
+ollama list
+```
+
+Confirm that `gemma3:4b` appears in the model list.
+
+**Step 5 – Test the Model**
+
+```powershell
+ollama run gemma3:4b
+```
+
+Enter a test prompt. Exit the model when finished.
+
+**Step 6 – Verify Ollama API**
+
+```powershell
+Invoke-RestMethod -Uri "http://localhost:11434/api/tags"
+```
+
+Ollama should be running in the background. If it is not running, start it using:
+
+```powershell
+ollama serve
+```
+
+### Environment Configuration
+
+RAYA supports these optional environment variables:
+
+```env
+OLLAMA_HOST=http://localhost:11434
+LOCAL_MODEL_NAME=gemma3:4b
+```
+
+If these variables are not configured, RAYA uses the default values shown above.
+
+### Important Notes
+
+- Ollama must be installed on the computer running RAYA.
+- The `gemma3:4b` model must be downloaded before using local AI features.
+- Ollama must be running while RAYA uses the local AI module.
+- Both `raya_core/local_model.py` and `raya_core/local_llm.py` use the `LOCAL_MODEL_NAME` environment variable.
+- Internet access is required to download Ollama and the model. Normal local inference can run without an internet connection once setup is complete.
+- Model performance depends on the computer's available RAM and hardware.
+
+
+## 3.11 Conversation History and Memory Management
+
+### Purpose
+To maintain records of user interactions and support relevant information retrieval.
+
+### Technology
+SQLite.
+
+### Requirements
+- Store user queries.
+- Store assistant responses.
+- Maintain conversation records.
+- Retrieve previously stored information where supported.
+- Organize data using database tables.
+- Handle database connection errors.
+- Avoid unnecessary duplicate records.
+- Preserve existing conversation data.
+
+### Expected Behaviour
+Relevant interactions should be stored locally so that conversation history can be maintained and accessed through supported functionality.
+
+---
+
+## 3.12 Caching and Retrieval System
+
+### Purpose
+To improve performance and reduce repeated processing.
+
+### Requirements
+- Cache supported query results.
+- Retrieve previously cached information.
+- Avoid unnecessary repeated API calls where appropriate.
+- Manage cached information.
+- Handle missing or invalid cache files.
+- Support cache updates.
+- Maintain consistency between cached data and retrieved information.
+
+### Expected Behaviour
+Repeated supported queries should be able to use cached information when it is still valid.
+
+---
+
+## 3.13 Image Processing Module
+
+### Purpose
+To support image input and basic image-related processing.
+
+### Requirements
+- Accept supported image files.
+- Validate image formats.
+- Check image file accessibility.
+- Process valid image inputs.
+- Handle unsupported image formats.
+- Handle missing or corrupted image files.
+- Provide appropriate error messages.
+
+---
+
+## 3.14 PDF Processing Module
+
+### Purpose
+To extract and summarize information from PDF documents.
+
+### Requirements
+- Accept PDF files.
+- Validate PDF inputs.
+- Extract text from readable PDF documents.
+- Process extracted text.
+- Generate text summaries.
+- Handle empty PDF documents.
+- Handle corrupted or unreadable files.
+- Handle PDF processing errors.
+
+### Expected Behaviour
+When a valid PDF is provided, RAYA should extract its readable content and generate a summary using the available summarization functionality.
+
+---
+
+# 4. NON-FUNCTIONAL REQUIREMENTS
+
+## 4.1 Reliability
+
+- The application should operate without unexpected termination.
+- Individual module failures should not crash the entire system.
+- External service errors should be handled gracefully.
+- Invalid inputs should not cause application failure.
+
+## 4.2 Performance
+
+- Common operations should execute efficiently.
+- Network requests should use appropriate timeout values.
+- Caching should reduce repeated processing.
+- The application should avoid unnecessary API calls.
+
+## 4.3 Security
+
+- API keys must be stored in environment variables.
+- Secret credentials must not be committed to Git.
+- Sensitive configuration files must be excluded from public repositories.
+- Database access should be handled safely.
+- Error messages should not expose secret credentials.
+
+## 4.4 Maintainability
+
+- The project should follow a modular architecture.
+- Each major functionality should be organized into appropriate modules.
+- Code should be readable and maintainable.
+- Dependencies should be documented.
+- Git should be used for version control.
+
+## 4.5 Usability
+
+- The interface should be simple.
+- Commands should be easy to understand.
+- Responses should be readable.
+- Error messages should guide users appropriately.
+
+---
+
+# 5. TECHNOLOGY STACK AND DEPENDENCIES
+
+| Technology | Purpose |
+|---|---|
+| Python 3.11 | Core application development |
+| VS Code | Development environment |
+| SQLite | Local database |
+| Git | Version control |
+| Ollama | Local AI model integration |
+| OpenWeather API | Weather information |
+| Wikipedia API | Knowledge retrieval |
+| arXiv API | Academic research |
+| Google News RSS | News retrieval |
+| Feedparser | RSS feed processing |
+| Requests | HTTP communication |
+| BeautifulSoup | HTML processing |
+| Pygame | Audio functionality |
+| PyPDF2 | PDF text extraction |
+| Pillow | Image processing |
+| Colorama | Terminal formatting |
+
+---
+
+# 6. SYSTEM ARCHITECTURE
+
+RAYA follows a modular architecture with the following major components:
+
+### 6.1 User Interface Layer
+Receives user input and displays assistant responses.
+
+### 6.2 Input Processing Layer
+Processes user queries and prepares them for further analysis.
+
+### 6.3 Intent Detection Layer
+Identifies the purpose and category of user requests.
+
+### 6.4 Orchestration Layer
+Coordinates the processing engines and selects the appropriate execution path.
+
+### 6.5 Processing Engine Layer
+Contains the mathematical, knowledge retrieval, local AI, and other specialized engines.
+
+### 6.6 External Integration Layer
+Communicates with external APIs and online information sources.
+
+### 6.7 Data Management Layer
+Manages SQLite records, conversation history, and caching.
+
+### 6.8 Response Generation Layer
+Formats and displays the final response.
+
+---
+
+# 7. ERROR HANDLING REQUIREMENTS
+
+The system must handle the following conditions:
+
+- Missing API credentials.
+- Invalid or inactive API keys.
+- Internet connectivity failures.
+- External API timeouts.
+- Unavailable RSS feeds.
+- Invalid city names.
+- Unavailable Ollama service.
+- Missing local AI models.
+- Invalid user queries.
+- Unsupported commands.
+- Database access errors.
+- Missing image files.
+- Invalid PDF documents.
+- Empty or unreadable document content.
+- Missing cache files.
+
+The system should provide meaningful error messages and continue running whenever possible.
+
+---
+
+# 8. TESTING REQUIREMENTS
+
+Each module must be tested individually and as part of the complete application.
+
+### 8.1 Functional Testing
+Verify that every supported feature performs its intended operation.
+
+### 8.2 Integration Testing
+Verify communication between the user interface, orchestrator, processing engines, database, and external APIs.
+
+### 8.3 Error Handling Testing
+Verify that invalid inputs, network failures, and unavailable services are handled correctly.
+
+### 8.4 Security Testing
+Verify that API keys and sensitive credentials are not exposed in source code or version control.
+
+### 8.5 Regression Testing
+Verify that modifications do not break previously working features.
+
+---
+
+# 9. ACCEPTANCE CRITERIA
+
+The project is accepted when:
+
+1. RAYA starts successfully.
+2. The command-line interface accepts user input.
+3. All implemented core modules work as intended.
+4. Mathematical calculations return correct results.
+5. Date and time functionality works correctly.
+6. Weather integration works with a valid and activated API key.
+7. News retrieval returns relevant results.
+8. Research retrieval provides available academic information.
+9. Wikipedia integration returns useful information.
+10. Local AI integration works when Ollama is available.
+11. Conversation data is stored correctly.
+12. Caching works for supported queries.
+13. Image processing handles supported inputs.
+14. PDF extraction and summarization work for readable documents.
+15. Application errors are handled gracefully.
+16. Sensitive credentials remain protected.
+17. Existing functionality is preserved after stabilization.
+
+---
+
+# 10. FUTURE ENHANCEMENTS
+
+The following capabilities may be considered for future development:
+
+- Voice-based interaction.
+- Advanced graphical user interface.
+- Improved long-term contextual memory.
+- Multilingual voice support.
+- Advanced image understanding.
+- Personalized user profiles.
+- Smart reminders and task automation.
+- Additional AI model integrations.
+- Advanced knowledge retrieval.
+- Improved response personalization.
+
+These enhancements are outside the current Phase 1 scope unless separately implemented and verified.
+
+---
+
+# 11. FINAL PROJECT DELIVERABLE
+
+The final Phase 1 deliverable consists of:
+
+- Python-based RAYA application.
+- Modular processing architecture.
+- AI orchestration functionality.
+- Mathematical processing engine.
+- Weather and news integrations.
+- Research and knowledge retrieval.
+- Local AI integration.
+- Database and conversation management.
+- Image and PDF processing.
+- Configuration and dependency documentation.
+- Git version-controlled project source code.
+
+---
+
+# 12. PROJECT CONCLUSION
+
+RAYA is designed as a modular and extensible Personal AI Assistant that combines intelligent conversation, information retrieval, calculations, research assistance, external API integrations, local AI processing, and document handling.
+
+The project brings multiple everyday assistance capabilities together in one application.
+
+The Phase 1 objective is to deliver a stable, maintainable, secure, and functional foundation for future AI-powered enhancements.
+
+**Project Name:** RAYA – Personal AI Assistant
+**Project Phase:** Phase 1

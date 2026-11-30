@@ -1,0 +1,14 @@
+requests
+certifi
+feedparser
+beautifulsoup4
+colorama
+python-dotenv
+Pillow
+rapidfuzz
+sympy
+wikipedia
+pyfiglet
+pygame
+PyPDF2
+pywhatkit
